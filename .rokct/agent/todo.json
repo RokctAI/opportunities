@@ -1,5 +1,15 @@
 {
-  "title": "Tender Enrichment Queue: 2026-12-06",
-  "pending_count": 0,
-  "files": []
+  "title": "Tender Enrichment Queue: 2026-12-08",
+  "pending_count": 9,
+  "files": [
+    "03_tenders/musina-rfq50.md",
+    "03_tenders/ocds-9t57fa-162667/ocds-9t57fa-162667.md",
+    "03_tenders/ocds-9t57fa-165369/ocds-9t57fa-165369.md",
+    "03_tenders/thulamela-2f0a244037.md",
+    "03_tenders/thulamela-3ec1be04c3.md",
+    "03_tenders/thulamela-7a9d453828.md",
+    "03_tenders/thulamela-7c531bc2eb.md",
+    "03_tenders/thulamela-f5f3d634bb.md",
+    "03_tenders/thulamela-f945fa9323.md"
+  ]
 }

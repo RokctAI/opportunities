@@ -42,5 +42,10 @@ RECONSTRUCTION OF HOLLYWOOD TO SIBASA
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->
-- [ ] Review Tender Documents | 1
-- [ ] Prepare Initial Response | 3
+- [ ] Confirm CIDB contractor grading '6CE OR HIGHER' is active and in good standing (stated in tender document) | 1
+- [ ] Complete and sign all mandatory forms: MBD 2, MBD 3, MBD 4, MBD 5, MBD 6, MBD 7, MBD 8, MBD 9, MBD1, SBD7 | 1
+- [ ] Verify Tax Compliance status on SARS and provide valid PIN | 1
+- [ ] Obtain COIDA Letter of Good Standing from the Compensation Fund | 2
+- [ ] Draft detailed methodology addressing 'Ductility @ 15°C' (75 pts) | 3
+- [ ] Draft detailed methodology addressing 'ALL SECTIONS' (48 pts) | 3
+- [ ] Gather Trinity of Evidence (Appointment, SLA, Completion) for previous projects | 2
