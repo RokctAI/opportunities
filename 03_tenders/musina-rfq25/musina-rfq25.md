@@ -23,6 +23,7 @@ RFQ25 Supply and delivery of Working tools of trade (pdf)
 - **Is it compulsory?**: No
 - **Briefing Date and Time**: N/A
 - **Briefing Venue**: N/A
+- **Briefing Teams Link**: N/A
 
 ## Enquiries
 - **Contact Person**: N/A

@@ -23,6 +23,7 @@ RECONSTRUCTION OF HOLLYHOOD TO SIBASA
 - **Is it compulsory?**: No
 - **Briefing Date and Time**: N/A
 - **Briefing Venue**: N/A
+- **Briefing Teams Link**: N/A
 
 ## Enquiries
 - **Contact Person**: N/A
@@ -33,6 +34,7 @@ RECONSTRUCTION OF HOLLYHOOD TO SIBASA
 - **Direct Link**: https://www.thulamela.gov.za/Documents/RECONSTRUCTION%20OF%20HOLLYHOOD%20TO%20SIBASA.pdf
 - **Tender Documents**:
     - [Advert](https://www.thulamela.gov.za/Documents/RECONSTRUCTION%20OF%20HOLLYHOOD%20TO%20SIBASA.pdf)
+    - [THULAMELA LOCAL MUNICIPALITY TENDER APPLICATION FORM](https://www.thulamela.gov.za/Documents/THULAMELA%20LOCAL%20MUNICIPALITY%20TENDER%20APPLICATION%20FORM..pdf)
 
 
 ## Audit & Status

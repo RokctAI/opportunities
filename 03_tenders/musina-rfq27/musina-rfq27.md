@@ -23,6 +23,7 @@ RFQ27 Service provider for Repair and Restore New Building at Municipal Vehicle 
 - **Is it compulsory?**: No
 - **Briefing Date and Time**: N/A
 - **Briefing Venue**: N/A
+- **Briefing Teams Link**: N/A
 
 ## Enquiries
 - **Contact Person**: N/A
