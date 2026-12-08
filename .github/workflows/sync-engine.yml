@@ -24,6 +24,16 @@ jobs:
     # was committed, discarding a fully successful OCDS sync.
     timeout-minutes: 300
     permissions: write-all
+    # pulsar-ocr (PaddleOCR, RokctAI/core pulsar/services/ocr) reads scanned
+    # tender PDFs during enrichment; pdf_to_md.py posts page images to it.
+    services:
+      ocr:
+        image: ghcr.io/rokctai/occultation/pulsar-ocr:latest
+        credentials:
+          username: ${{ github.actor }}
+          password: ${{ secrets.MONOREPO_PAT }}
+        ports:
+          - 8866:8866
     steps:
       - uses: actions/checkout@v4
         with:
@@ -78,6 +88,8 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         timeout-minutes: 60
         continue-on-error: true
+        env:
+          PULSAR_OCR_URL: http://localhost:8866
         run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/pdf_to_md.py
 
       - name: 🚀 Commit Enrichment Progress (PDF extraction)
