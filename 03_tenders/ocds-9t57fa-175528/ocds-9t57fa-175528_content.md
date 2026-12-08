@@ -1,0 +1,7 @@
+NOTICE OF EXTENSION
+RFB/MW/ES-10/2026-27/01: THE APPOINTMENT OF CONTRACTOR FOR THE CONSTRUCTION OF A NEW BAKUBUNG RESERVOIR WITH
+ITS RELATED INFRASTRUCTURE - CIDB Grading 8CE or Higher
+The above-mentioned tender closing date has been extended from the 27 November 2026 at 12:00 to 11 December 2026 at 12:00.
+For any queries or further clarification, please send email to tenders@magalieswater.co.za
+NB: PLEASE NOTE THAT THE EXTENSION IS FOR BIDDERS WHO ATTENDED THE VIRTUAL COMPULSORY BRIEFING SESSION ON 03
+NOVEMBER 2026.
