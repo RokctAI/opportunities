@@ -1,0 +1,23 @@
+# Grant Opportunity: Alfred Kordelin Foundation Art Grants 2025 (Finland)
+
+## Quick Stats
+- **Organization**: Alfred Kordelin Foundation
+- **Deadline**: Ongoing
+- **Funding Amount**: EUR 45,000
+- **Focus Area**: General
+
+## Eligibility
+- Eligible Countries: Finland. 
+
+## Description
+Alfred Kordelin Foundation Art Grants 2025 (Finland) - Refer to source for full description.
+
+## How to Apply
+- **Applying Link**: https://kordelin.fi/apurahat-taide
+- **Source**: https://fundsforcompanies.fundsforngos.org/grant/alfred-kordelin-foundation-art-grants-2025-finland/
+- **Source Card**: sources/fundsforcompaniesUS.md
+
+## Audit & Status
+- **Verification Status**: UNVERIFIED
+- **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
+- **Last Verified**: 2026-12-08

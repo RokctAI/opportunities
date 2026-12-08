@@ -162,7 +162,7 @@
     "contact_person": "Mr Mthombeni M 076 061 2618 mikemt@musina.gov.za",
     "email": "N/A",
     "telephone": "N/A",
-    "direct_link": "https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b18371c4e9871796749084",
+    "direct_link": "https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b185fe4e33291796759524",
     "tender_documents": "",
     "status": "ACTIVE",
     "data_completeness": "COMPLETE",
@@ -171,7 +171,7 @@
     "documents": [
       {
         "title": "Tender Notice",
-        "url": "https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b18371c4e9871796749084"
+        "url": "https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b185fe4e33291796759524"
       }
     ],
     "conditions": "",
@@ -13418,7 +13418,7 @@
     "tender_type": "Request for Bid(Open-Tender)",
     "province": "KwaZulu-Natal",
     "date_published": "2026-11-06",
-    "closing_date": "2027-01-21 11:00",
+    "closing_date": "2027-01-21 12:00",
     "place_required": "58 VAN ECK PLACE, MKONDENI, PIETERMARITZBURG, 3201",
     "esubmission": "No",
     "two_envelope_submission": "No",
@@ -13444,6 +13444,10 @@
       {
         "title": "N.002-267-2024-2R_Addendum_2_Final__signed.zip",
         "url": "https://www.etenders.gov.za/home/Download?blobName=ba6d0335-8343-4627-ae29-ca7e3b7b654f.zip&downloadedFileName=N.002-267-2024-2R_Addendum_2_Final__signed.zip"
+      },
+      {
+        "title": "N.002-267-2024.2R --Addendum 03.zip",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=99b649c1-7721-422d-ac1d-82bb8b208794.zip&downloadedFileName=N.002-267-2024.2R%20--Addendum%2003.zip"
       },
       {
         "title": "N.002-267-2024_2R- _FORM A2- FORM E1.docx",
@@ -23200,6 +23204,10 @@
         "url": "https://www.etenders.gov.za/home/Download?blobName=cf706337-2a9d-4f87-9cfb-bca4c0b2dfca.pdf&downloadedFileName=Addendum%20No.%2001%20-%20H004L2710RFP00198%20signed.pdf"
       },
       {
+        "title": "Addendum No. 02 - H004L2710RFP00198_inputs signed.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=673e0070-0919-4f31-beaa-28debbcbb1a3.pdf&downloadedFileName=Addendum%20No.%2002%20-%20H004L2710RFP00198_inputs%20signed.pdf"
+      },
+      {
         "title": "TENDER DOCUMENT  H004L2710RFP00198.pdf",
         "url": "https://www.etenders.gov.za/home/Download?blobName=d2176afa-be39-4c1a-972e-a15e29f4e958.pdf&downloadedFileName=TENDER%20DOCUMENT%20%20H004L2710RFP00198.pdf"
       }
@@ -31911,13 +31919,17 @@
     "contact_person": "Ntombizodwa Duma",
     "email": "tenders@caa.co.za",
     "telephone": "011-545-1262",
-    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=c8f0e734-f190-4903-9794-dff7f24fccc7.pdf&downloadedFileName=Tender%20Document%20-%20PR%20Social%20Media%20and%20Media%20Monitoring%20-%20November%202026.pdf",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=fb435671-cbdb-48cc-9767-319cf1f8d7b2.pdf&downloadedFileName=Enquiries%20-%20PR%20BID%20responses%20-%208%20December%202026.pdf",
     "tender_documents": "",
     "status": "ACTIVE",
     "data_completeness": "COMPLETE",
     "last_verified": "2026-12-08",
     "category": "Services: Professional",
     "documents": [
+      {
+        "title": "Enquiries - PR BID responses - 8 December 2026.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=fb435671-cbdb-48cc-9767-319cf1f8d7b2.pdf&downloadedFileName=Enquiries%20-%20PR%20BID%20responses%20-%208%20December%202026.pdf"
+      },
       {
         "title": "Tender Document - PR Social Media and Media Monitoring - November 2026.pdf",
         "url": "https://www.etenders.gov.za/home/Download?blobName=c8f0e734-f190-4903-9794-dff7f24fccc7.pdf&downloadedFileName=Tender%20Document%20-%20PR%20Social%20Media%20and%20Media%20Monitoring%20-%20November%202026.pdf"
@@ -32243,10 +32255,6 @@
         "url": "https://www.etenders.gov.za/home/Download?blobName=c5cb814a-7780-46ee-91ba-a8b168fba5d3.pdf&downloadedFileName=1.%20RFT%20-%20Content%20Generation%20-%2018.11.26.pdf"
       },
       {
-        "title": "2. Pricing Schedule and Returnable documents - editable version.docx",
-        "url": "https://www.etenders.gov.za/home/Download?blobName=5540aaa6-3f9b-4d2b-a59b-ea32e1d959ba.docx&downloadedFileName=2.%20Pricing%20Schedule%20and%20Returnable%20documents%20-%20editable%20version.docx"
-      },
-      {
         "title": "3. ANNEXURE A - Distribution Network.docx",
         "url": "https://www.etenders.gov.za/home/Download?blobName=ecec45be-813e-4315-bc93-34c697249cc6.docx&downloadedFileName=3.%20ANNEXURE%20A%20-%20Distribution%20Network.docx"
       },
@@ -32261,6 +32269,14 @@
       {
         "title": "6. Designer Table.docx",
         "url": "https://www.etenders.gov.za/home/Download?blobName=627308d1-a4d4-4695-aa47-47f46527edc8.docx&downloadedFileName=6.%20Designer%20Table.docx"
+      },
+      {
+        "title": "Addendum No. 1 - Content Generation RFT- Annexure C - Revised Pricing Schedule and Returnable documents - editable version.docx",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=1c00a882-f2ee-4574-94d9-c24e38ed41e8.docx&downloadedFileName=Addendum%20No.%201%20-%20Content%20Generation%20RFT-%20Annexure%20C%20-%20Revised%20Pricing%20Schedule%20and%20Returnable%20documents%20-%20editable%20version.docx"
+      },
+      {
+        "title": "Addendum_No._1_-_Content_Generation_RFT-__Clarification_questions_and_responses_signed_.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=5c8b5d43-b191-480b-8c59-ca0bcb868524.pdf&downloadedFileName=Addendum_No._1_-_Content_Generation_RFT-__Clarification_questions_and_responses_signed_.pdf"
       }
     ],
     "conditions": "All enquiries must be emailed to ProcurementHO3@sanral.co.za Enquiries will close at 16h00 on Tuesday, 01 December 2026. SANRAL will not be obliged to respond to any queries received after this date. No unauthorised alteration, addition or note entered by the Bidder in the RFT documents shall modify the issued RFT. There is no tender briefing session for this tender.",
@@ -102272,6 +102288,286 @@
     "description": "INVITATION FOR EXPRESSIONS OF INTEREST FROM SERVICE PROVIDERS TO PROVIDE EQUIPMENT CERTIFICATION SERVICES ON BEHALF OF ICASA FOR A PERIOD OF NINE (9) YEARS AND ELEVEN (11) MONTHS",
     "about": "INVITATION FOR EXPRESSIONS OF INTEREST FROM SERVICE PROVIDERS TO PROVIDE EQUIPMENT CERTIFICATION SERVICES ON BEHALF OF ICASA FOR A PERIOD OF NINE (9) YEARS AND ELEVEN (11) MONTHS",
     "slug": "ocds-9t57fa-181713"
+  },
+  {
+    "title": "Tender Opportunity: ICASA 06-2026",
+    "tender_number": "ocds-9t57fa-181715",
+    "institution": "Independent Communications Authority of South Africa (ICASA)",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Bid(Open-Tender)",
+    "province": "Gauteng",
+    "date_published": "2026-12-08",
+    "closing_date": "2027-02-01 11:00",
+    "place_required": "350 Witch-Hazel Ave, Eco-Park, Eco-Park Estate, Centurion/ Pretoria, 0144",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "120",
+    "category_id": "48",
+    "department_id": "251",
+    "province_id": "8",
+    "is_there_a_briefing_session": "Yes",
+    "is_it_compulsory": "No",
+    "briefing_date_and_time": "2027-01-18 13:00",
+    "briefing_venue": "https://teams.microsoft.com/meet/354507016844712?p=Xt1WlBmR8UqYVTqr4u",
+    "briefing_teams_link": "https://teams.microsoft.com/meet/354507016844712?p=Xt1WlBmR8UqYVTqr4u",
+    "contact_person": "Bid Administration Office",
+    "email": "bidadministration@icasa.org.za",
+    "telephone": "012-568-3139",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=ae5d1c2b-349a-40ca-a98e-b70c4211f0d5.pdf&downloadedFileName=Annexure%20A%20To%20appoint%20a%20service%20provider%20to%20administer%20a%20360%20degree%20online%20assessment%20annually%20for%20ICASA%20for%20a%20period%20of%20three%20Years.pdf",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Other service activities",
+    "documents": [
+      {
+        "title": "Annexure A To appoint a service provider to administer a 360 degree online assessment annually for ICASA for a period of three Years.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=ae5d1c2b-349a-40ca-a98e-b70c4211f0d5.pdf&downloadedFileName=Annexure%20A%20To%20appoint%20a%20service%20provider%20to%20administer%20a%20360%20degree%20online%20assessment%20annually%20for%20ICASA%20for%20a%20period%20of%20three%20Years.pdf"
+      },
+      {
+        "title": "Annexure J Bid Document.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=cf7f9109-d12d-472a-834e-46942abf2a23.pdf&downloadedFileName=Annexure%20J%20Bid%20Document.pdf"
+      },
+      {
+        "title": "GCC ICASA 06 2026.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=f5364055-e10c-4652-8592-396c3b168e49.pdf&downloadedFileName=GCC%20ICASA%2006%202026.pdf"
+      }
+    ],
+    "conditions": "",
+    "description": "APPOINTMENT OF A SUITABLE SERVICE PROVIDER TO ADMINISTER A 360 DEGREE ONLINE ASSESSMENT ANNUALLY FOR ICASA FOR A PERIOD OF THREE (3) YEARS ON AN 80/20 PPPFA 2000: PREFERENTIAL PROCUREMENT REGULATIONS, 2022",
+    "about": "APPOINTMENT OF A SUITABLE SERVICE PROVIDER TO ADMINISTER A 360 DEGREE ONLINE ASSESSMENT ANNUALLY FOR ICASA FOR A PERIOD OF THREE (3) YEARS ON AN 80/20 PPPFA 2000: PREFERENTIAL PROCUREMENT REGULATIONS, 2022",
+    "slug": "ocds-9t57fa-181715"
+  },
+  {
+    "title": "Tender Opportunity: HO/PGC/ICT/524/10/2026",
+    "tender_number": "ocds-9t57fa-181718",
+    "institution": "Passenger Rail Agency of South Africa",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Proposal",
+    "province": "National",
+    "date_published": "2026-12-08",
+    "closing_date": "2027-02-01 12:00",
+    "place_required": "Wolmarans Street, Braamfontein, Johannesburg, 2017",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "90",
+    "category_id": "63",
+    "department_id": "534",
+    "province_id": "7",
+    "is_there_a_briefing_session": "Yes",
+    "is_it_compulsory": "Yes",
+    "briefing_date_and_time": "2026-12-15 11:00",
+    "briefing_venue": "Umjantshi House, 30 Wolmarans Street, Braamfontein. Johannesburg. 2000",
+    "briefing_teams_link": "N/A",
+    "contact_person": "Hloni Mahlonoko",
+    "email": "lehlohonolo.mahlonoko@prasa.com",
+    "telephone": "011-013-1790",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=c11e1f17-6e08-4049-82b0-785cd06f787b.docx&downloadedFileName=BID%20COVER%20-%20Telecommunication.docx",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Telecommunications",
+    "documents": [
+      {
+        "title": "BID COVER - Telecommunication.docx",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=c11e1f17-6e08-4049-82b0-785cd06f787b.docx&downloadedFileName=BID%20COVER%20-%20Telecommunication.docx"
+      },
+      {
+        "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=7afef435-1e4d-436c-b6a4-3184703c23d6.pdf&downloadedFileName=SAP%20Ariba%20Sourcing%20User%20Guide%20-%20Supplier%20Responses%20E-Tender.pdf"
+      },
+      {
+        "title": "Scope of works - Telecomnmunication Services.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=c16c7a8a-7631-4f3e-943b-67de4161c020.pdf&downloadedFileName=Scope%20of%20works%20-%20Telecomnmunication%20Services.pdf"
+      }
+    ],
+    "conditions": "Bidders are advised to refer to the SAP Ariba Supplier Guide for assistance with completing and submitting their bids online.",
+    "description": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS.",
+    "about": "THE APPOINTMENT OF STRATEGIC PARTNER FOR THE PROVISION OF TELECOMMUNICATION SERVICES, INCLUDING SERVICE PROVIDER INVESTMENT IN INFRASTRUCTURE WHERE REQUIRED, FOR A PERIOD OF THIRTY-SIX (36) MONTHS ON AN AS-AND- WHEN-REQUIRED BASIS",
+    "slug": "ocds-9t57fa-181718"
+  },
+  {
+    "title": "Tender Opportunity: NKO 62/2026",
+    "tender_number": "ocds-9t57fa-181723",
+    "institution": "Nkomazi Local Municipality",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Bid(Open-Tender)",
+    "province": "Mpumalanga",
+    "date_published": "2026-12-08",
+    "closing_date": "2027-01-19 12:00",
+    "place_required": "9 Park Street, Malalane, Malalane, 1320",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "90",
+    "category_id": "61",
+    "department_id": "486",
+    "province_id": "9",
+    "is_there_a_briefing_session": "Yes",
+    "is_it_compulsory": "No",
+    "briefing_date_and_time": "2026-12-11 10:00",
+    "briefing_venue": "Municipal Town Hall (Kobwa), Fish Eagle, Malalane",
+    "briefing_teams_link": "N/A",
+    "contact_person": "Ms S T Madalane",
+    "email": "Sharon.Madalani@nkomazi.gov.za",
+    "telephone": "013-790-0245",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=6f610cf8-8db5-4e89-8862-7fd6e60b25e1.pdf&downloadedFileName=HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Services: General",
+    "documents": [
+      {
+        "title": "HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=6f610cf8-8db5-4e89-8862-7fd6e60b25e1.pdf&downloadedFileName=HYGIENE-TENDER-REVIEW-FOR-2027-04-Dec.pdf"
+      },
+      {
+        "title": "Signed-Advert-for-Hygien-Services.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=ece5ae95-e568-4310-9c29-60c90306c0dc.pdf&downloadedFileName=Signed-Advert-for-Hygien-Services.pdf"
+      }
+    ],
+    "conditions": "",
+    "description": "APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HYGIENE SERVICES AT NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
+    "about": "APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF HYGIENE SERVICES AT NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTHS",
+    "slug": "ocds-9t57fa-181723"
+  },
+  {
+    "title": "Tender Opportunity: NKO 61/2026",
+    "tender_number": "ocds-9t57fa-181725",
+    "institution": "Nkomazi Local Municipality",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Bid(Open-Tender)",
+    "province": "Mpumalanga",
+    "date_published": "2026-12-08",
+    "closing_date": "2027-01-19 10:00",
+    "place_required": "9 Park Street, Malalane, Malalane, 1320",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "90",
+    "category_id": "4",
+    "department_id": "486",
+    "province_id": "9",
+    "is_there_a_briefing_session": "Yes",
+    "is_it_compulsory": "No",
+    "briefing_date_and_time": "2026-12-11 10:00",
+    "briefing_venue": "Municipal Town Hall (Kobwa), Fish Eagle, Malalane",
+    "briefing_teams_link": "N/A",
+    "contact_person": "Mr A Rana",
+    "email": "aziz.rana@nkomazi.gov.za",
+    "telephone": "013-790-0245",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=891d3e23-f97b-4871-897e-f5da46ad685d.pdf&downloadedFileName=ADVERT-SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Education",
+    "documents": [
+      {
+        "title": "ADVERT-SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=891d3e23-f97b-4871-897e-f5da46ad685d.pdf&downloadedFileName=ADVERT-SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf"
+      },
+      {
+        "title": "SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf"
+      }
+    ],
+    "conditions": "",
+    "description": "REQUEST FOR PROPOSALS FROM A PANEL OF ACCREDITED SERVICE PROVIDERS FOR THE PROVISION OF SKILLS PROGRAMME TRAINING, LEARNERSHIPS AND APPRENTICESHIP FOR NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTH",
+    "about": "REQUEST FOR PROPOSALS FROM A PANEL OF ACCREDITED SERVICE PROVIDERS FOR THE PROVISION OF SKILLS PROGRAMME TRAINING, LEARNERSHIPS AND APPRENTICESHIP FOR NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF THIRTY-SIX (36) MONTH",
+    "slug": "ocds-9t57fa-181725"
+  },
+  {
+    "title": "Tender Opportunity: RFQ/SASSETA/2425135/4-4P",
+    "tender_number": "ocds-9t57fa-181727",
+    "institution": "Safety and Security Sector Education and Training Authority (Sasseta)",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Quotation",
+    "province": "Gauteng",
+    "date_published": "2026-12-08",
+    "closing_date": "2026-12-15 15:00",
+    "place_required": "74 Waterfall Drive, Corporate Campus Building 2, WaterfallCity, Midrand, 2090",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "90",
+    "category_id": "86",
+    "department_id": "754",
+    "province_id": "8",
+    "is_there_a_briefing_session": "No",
+    "is_it_compulsory": "No",
+    "briefing_date_and_time": "N/A",
+    "briefing_venue": "N/A",
+    "briefing_teams_link": "N/A",
+    "contact_person": "Kabelo Standisi",
+    "email": "kstandisi@SASSETA.ORG.ZA",
+    "telephone": "000-000-0000",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=daa532a6-0575-4907-bcf6-88566a9ea5db.pdf&downloadedFileName=1.%20RFQ%20Document%20-%20Family%20Law%20Practitioner.pdf",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Services: Professional",
+    "documents": [
+      {
+        "title": "1. RFQ Document - Family Law Practitioner.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=daa532a6-0575-4907-bcf6-88566a9ea5db.pdf&downloadedFileName=1.%20RFQ%20Document%20-%20Family%20Law%20Practitioner.pdf"
+      },
+      {
+        "title": "2. Annexure A GCC.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=5de40c49-143f-461c-9893-d3cbb26a92ed.pdf&downloadedFileName=2.%20Annexure%20A%20GCC.pdf"
+      }
+    ],
+    "conditions": "",
+    "description": "Appointment of a service provider to moderate developed EISA instruments for registered occupational qualifications (OC: Family Law Practitioner 205 Credits)",
+    "about": "Appointment of a service provider to moderate developed EISA instruments for registered occupational qualifications (OC: Family Law Practitioner 205 Credits)",
+    "slug": "ocds-9t57fa-181727"
+  },
+  {
+    "title": "Tender Opportunity: Q71-2026-27",
+    "tender_number": "ocds-9t57fa-181728",
+    "institution": "City of Tshwane",
+    "source_card": "sources/etendersZA.md",
+    "flag": "ZA",
+    "tender_type": "Request for Quotation",
+    "province": "Gauteng",
+    "date_published": "2026-12-08",
+    "closing_date": "2026-12-15 10:00",
+    "place_required": "WATER AND SANITATION BUSINESS UNIT, PRETORIA, Pretroia, 0002",
+    "esubmission": "No",
+    "two_envelope_submission": "No",
+    "validity_days": "90",
+    "category_id": "77",
+    "department_id": "63",
+    "province_id": "8",
+    "is_there_a_briefing_session": "No",
+    "is_it_compulsory": "No",
+    "briefing_date_and_time": "N/A",
+    "briefing_venue": "N/A",
+    "briefing_teams_link": "N/A",
+    "contact_person": "JERRY KUTU",
+    "email": "JerryK@tshwane.gov.za",
+    "telephone": "012-358-6206",
+    "direct_link": "https://www.etenders.gov.za/home/Download?blobName=a758692c-5c43-46a8-a123-48cc23fc0b58.pdf&downloadedFileName=Q71-2026-27%20QUOTATION%20DOCUMENT.pdf",
+    "tender_documents": "",
+    "status": "ACTIVE",
+    "data_completeness": "COMPLETE",
+    "last_verified": "2026-12-08",
+    "category": "Electricity, gas, steam and air conditioning",
+    "documents": [
+      {
+        "title": "Q71-2026-27 QUOTATION DOCUMENT.pdf",
+        "url": "https://www.etenders.gov.za/home/Download?blobName=a758692c-5c43-46a8-a123-48cc23fc0b58.pdf&downloadedFileName=Q71-2026-27%20QUOTATION%20DOCUMENT.pdf"
+      }
+    ],
+    "conditions": "Bidders should therefore not deposit their bid response in the tender box but respond to the bid on the online platform https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110033563?anId=ANONYMOUS by no later than 10:00 on 15 December 2026.",
+    "description": "ADVERTISEMENT: APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY AND DELIVERY OF VARIOUS ULTRA-HIGH PURITY LABORATORY GASES FOR A PERIOD NOT EXCEEDING 12 MONTHS",
+    "about": "ADVERTISEMENT: APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY AND DELIVERY OF VARIOUS ULTRA-HIGH PURITY LABORATORY GASES FOR A PERIOD NOT EXCEEDING 12 MONTHS",
+    "slug": "ocds-9t57fa-181728"
   },
   {
     "title": "Tender Opportunity: RECONSTRUCTION OF HOLLYHOOD TO SIBASA",

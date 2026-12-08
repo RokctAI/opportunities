@@ -1,6 +1,6 @@
 {
-  "last_sync": "2026-12-08T17:00:45.441974",
-  "total_verified_all": 3483,
+  "last_sync": "2026-12-08T19:54:48.053921",
+  "total_verified_all": 3489,
   "global_defaults": [
     "Review Tender Documents",
     "Prepare Initial Response"
@@ -473,9 +473,9 @@
       }
     },
     "Grants": {
-      "total": 1781,
+      "total": 1880,
       "verified": 308,
-      "incomplete": 1094,
+      "incomplete": 1193,
       "classifications": {
         "Focus Area": {
           "General": 298,
@@ -490,8 +490,8 @@
       }
     },
     "Tenders": {
-      "total": 2009,
-      "verified": 2009,
+      "total": 2015,
+      "verified": 2015,
       "incomplete": 29,
       "classifications": {
         "Institution": {
@@ -500,7 +500,7 @@
           "Sekhukhune District Municipality": 5,
           "Ethekwini Metropolitan Municipality": 31,
           "Transnet SOC Ltd": 61,
-          "Passenger Rail Agency of South Africa": 30,
+          "Passenger Rail Agency of South Africa": 31,
           "Development Bank of Southern Africa": 19,
           "National Film and Video Foundation of South Africa": 1,
           "Joe Gqabi District Municipality": 4,
@@ -526,7 +526,7 @@
           "City Power \u2013 Johannesburg": 7,
           "Limpopo - Public Works": 1,
           "Ingquza Hill Local Municipality": 3,
-          "City of Tshwane": 8,
+          "City of Tshwane": 9,
           "City Council of Johannesburg": 11,
           "Swellendam Municipality": 3,
           "Greater Kokstad Local Municipality": 3,
@@ -551,7 +551,7 @@
           "Vhembe District Municipality": 28,
           "Ngaka Modiri Molema District Municipality": 3,
           "Eskom National Transmission Company of South Africa": 11,
-          "Safety and Security Sector Education and Training Authority (Sasseta)": 8,
+          "Safety and Security Sector Education and Training Authority (Sasseta)": 9,
           "UBUNTU LOCAL MUNICIPALITY": 4,
           "Oudtshoorn Municipality": 5,
           "Msukaligwa Local Municipality": 5,
@@ -582,6 +582,7 @@
           "Bitou Municipality": 13,
           "National Youth Development Agency": 2,
           "Greater Tzaneen Municipality": 5,
+          "Nkomazi Local Municipality": 2,
           "Prince Albert Municipality": 2,
           "Air Traffic and Navigation Services Company Limited": 30,
           "Eastern Cape - Agriculture": 5,
@@ -802,7 +803,7 @@
           "Inkomati Catchment Management Agency": 1,
           "DENEL (Pty) Ltd": 4,
           "Cape Winelands District Municipality": 4,
-          "Independent Communications Authority of South Africa (ICASA)": 2,
+          "Independent Communications Authority of South Africa (ICASA)": 3,
           "Department of Women, Youth and Persons with Disabilities (DWYPD)": 1,
           "Limpopo - Education": 4,
           "Small Business Development": 1,
@@ -900,12 +901,12 @@
           "Airports Company of South Africa Limited": 1
         },
         "Flag": {
-          "ZA": 2009
+          "ZA": 2015
         },
         "Tender Type": {
-          "Request for Quotation": 420,
-          "Request for Bid(Open-Tender)": 1254,
-          "Request for Proposal": 256,
+          "Request for Quotation": 422,
+          "Request for Bid(Open-Tender)": 1257,
+          "Request for Proposal": 257,
           "SITA contract": 2,
           "Request for Information": 22,
           "Request for Bid(Limited-Tender": 10,
@@ -915,14 +916,14 @@
           "Transversal contract": 4
         },
         "Province": {
-          "National": 243,
-          "Gauteng": 469,
+          "National": 244,
+          "Gauteng": 472,
           "Limpopo": 181,
           "KwaZulu-Natal": 258,
           "Eastern Cape": 189,
           "Western Cape": 242,
           "North West": 74,
-          "Mpumalanga": 198,
+          "Mpumalanga": 200,
           "Free State": 76,
           "Northern Cape": 74
         }
