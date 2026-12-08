@@ -38,7 +38,7 @@ RFQ27 Service provider for Repair and Restore New Building at Municipal Vehicle 
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-10-05
+- **Last Verified**: 2026-12-08
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->

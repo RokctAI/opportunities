@@ -38,7 +38,7 @@ RFQ25 Supply and delivery of Working tools of trade (pdf)
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-10-05
+- **Last Verified**: 2026-12-08
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->
