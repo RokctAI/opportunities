@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-08T16:43:18.606079",
+  "last_sync": "2026-12-08T17:00:45.441974",
   "total_verified_all": 3483,
   "global_defaults": [
     "Review Tender Documents",
@@ -473,9 +473,9 @@
       }
     },
     "Grants": {
-      "total": 1682,
+      "total": 1781,
       "verified": 308,
-      "incomplete": 995,
+      "incomplete": 1094,
       "classifications": {
         "Focus Area": {
           "General": 298,
