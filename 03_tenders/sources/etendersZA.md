@@ -1,10 +1,9 @@
 ---
 # Source: National eTenders Portal
 - **Name**: eTenders South Africa
-- **Type**: API (OCDS)
-- **URL**: https://ocds-api.etenders.gov.za/api/OCDSReleases
+- **Type**: API (eTenders site)
+- **URL**: https://www.etenders.gov.za/Home/PaginatedTenderOpportunities
 - **Is API**: true
-- **API Type**: OCDS
 - **Flag**: ZA
 - **Status**: ACTIVE
 - **Update Frequency**: Weekly
