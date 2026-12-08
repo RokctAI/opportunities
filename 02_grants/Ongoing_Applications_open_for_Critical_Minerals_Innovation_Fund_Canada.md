@@ -14,7 +14,7 @@ Applications open for Critical Minerals Innovation Fund (Canada) - Refer to sour
 
 ## How to Apply
 - **Applying Link**: https://www.ontario.ca/page/available-funding-opportunities-ontario-government#section-10
-- **Source**: https://fundsforcompanies.fundsforngos.org/grant/applications-open-for-critical-minerals-innovation-fund-canada-2/
+- **Source**: https://fundsforcompanies.fundsforngos.org/grant/applications-open-for-critical-minerals-innovation-fund-canada/
 - **Source Card**: sources/fundsforcompaniesUS.md
 
 ## Audit & Status
