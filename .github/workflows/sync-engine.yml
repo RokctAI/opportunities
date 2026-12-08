@@ -70,7 +70,11 @@ jobs:
         run: |
           git config --global user.name "rokctbot[bot]"
           git config --global user.email "rokctbot@users.noreply.github.com"
-          git add 03_tenders/ 01_equity/*.md 02_grants/ .rokct/agent/todo.json
+          # Publish the JSON now too, so the site gets fresh grants/equity/
+          # tenders even when enrichment later times out or is canceled
+          # (2026-12-08: a canceled run left grants.json frozen).
+          python .rokct/skills/.rok/opportunities_registry/scripts/registry_orchestrator/index.py || echo "orchestrator failed; publishing cards only"
+          git add 03_tenders/ 01_equity/*.md 02_grants/ .rokct/agent/todo.json published/api/
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
