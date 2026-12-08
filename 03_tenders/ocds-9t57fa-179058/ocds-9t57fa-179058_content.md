@@ -1,0 +1,31 @@
+BID NOTICES
+DEPARTMENT/ BID NUMBER / PROJECT DESCRIPTION CONTACT PERSON CLOSING DATE, TIME AND
+INSTITUTION CRITERIA & VENUE
+ACCREDITATION
+SCMU10-ANZ- APPOINTMENT OF A SCM RELATED ENQUIRIES –
+DEPT OF 26/27-0001 PROFESSIONAL SECURITY 11 H00 AM ON Monday, 14
+TRANSPORT: P/BBBEE: 80/20 SERVICE PROVIDER TO SECURE December 2026
+ALFRED NZO AND ENSURE SAFETY OF Mr. M. Mantangayi – Cell No.: 066 301 7118
+DISTRICT DEPARTMENTAL RESOURCES – Email.:
+(PLANT, MATERIAL, PERSONNEL, mfezeko.mantangayi@ectransport.gov.za E-Submission
+ETC.) FOR MOUNT FRERE DEPOT
+AND LUBHACWENI CAMP IN TECHNICAL ENQUIRIES
+ALFRED NZO DISTRICT
+MAINTENANCE SITES FOR A Ms. B. Mtyu www.etender portal.gov.za
+PERIOD OF THIRTY-SIX (36) Cell No: 076 414 9866
+MONTHS Email: Babalwa.mtyu@ectransport.gov.za
+BRIEFING SESSION
+A non-compulsory Clarification
+Meeting will be held at Thobile Bam
+Hall, Mount Frere, on Friday, 4
+December 2026 at 10h00 AM .
+AVAILABILITY OF DOCUMENT
+Bid documents will be available
+from 12h00 on Friday 20
+November 2026
+.Documents must be
+downloaded on
+www.ectransport.gov.za and/or
+www.etender portal.gov.za
+
+BID NOTICES
