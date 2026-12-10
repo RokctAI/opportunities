@@ -20,4 +20,4 @@ SWEF Established Business Grant for Young Entrepreneurs (UK) - Refer to source f
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-28
+- **Last Verified**: 2026-12-10

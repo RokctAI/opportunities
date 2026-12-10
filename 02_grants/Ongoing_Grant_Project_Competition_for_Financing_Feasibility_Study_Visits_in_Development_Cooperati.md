@@ -20,4 +20,4 @@ Grant Project Competition for Financing Feasibility Study Visits in Development 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-08
+- **Last Verified**: 2026-12-10

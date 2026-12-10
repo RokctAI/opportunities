@@ -20,4 +20,4 @@ Request for Applications for Pilot: Net-Zero Transformation (Canada) - Refer to 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-08-31
+- **Last Verified**: 2026-12-10

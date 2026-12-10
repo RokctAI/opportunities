@@ -13,11 +13,11 @@
 StartupTN x Transition VC: Investor Connect for ClimateTech Startups - Refer to source for full description.
 
 ## How to Apply
-- **Applying Link**: https://fundsforcompanies.fundsforngos.org/events/startuptn-x-transition-vc-investor-connect-for-climatetech-startups/
+- **Applying Link**: N/A
 - **Source**: https://fundsforcompanies.fundsforngos.org/events/startuptn-x-transition-vc-investor-connect-for-climatetech-startups/
 - **Source Card**: sources/fundsforcompaniesUS.md
 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-09-21
+- **Last Verified**: 2026-12-10

@@ -7,7 +7,7 @@
 - **Flag**: ZA
 - **Tender Type**: Request for Bid
 - **Province**: Limpopo
-- **Date Published**: 2026-12-08
+- **Date Published**: 2026-12-10
 - **Closing Date**: 2026-12-14
 - **Place Required**: Musina
 
@@ -31,15 +31,15 @@ Contractor for the reconstruction of Doreen Farm, Hope Primary School access bri
 - **Telephone**: N/A
 
 ## Documents & Links
-- **Direct Link**: https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b185fe4e33291796759524
+- **Direct Link**: https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b1b35dcc5a961796945372
 - **Tender Documents**:
-    - [Tender Notice](https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b185fe4e33291796759524)
+    - [Tender Notice](https://www.musina.gov.za/download/tender-notice-18-2026-2027/?wpdmdl=39160&refresh=6b1b35dcc5a961796945372)
 
 
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: COMPLETE
-- **Last Verified**: 2026-12-08
+- **Last Verified**: 2026-12-10
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->

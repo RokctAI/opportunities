@@ -20,4 +20,4 @@ DLRCC Shop Front Improvement Scheme Grant (Ireland) - Refer to source for full d
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-21
+- **Last Verified**: 2026-12-10

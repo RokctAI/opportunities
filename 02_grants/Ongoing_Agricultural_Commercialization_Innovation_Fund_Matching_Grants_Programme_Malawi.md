@@ -1,16 +1,16 @@
 # Grant Opportunity: Agricultural Commercialization Innovation Fund Matching Grants Programme (Malawi)
 
 ## Quick Stats
-- **Organization**: TRADE Programme & Ministry of Agriculture Malawi
+- **Organization**: Agriculture Commercialization Innovation Fund
 - **Deadline**: Ongoing
-- **Funding Amount**: Up to USD 100,000
-- **Focus Area**: Agribusiness, Agri-Tech, Commercial Agriculture, Supply Chain
+- **Funding Amount**: up to USD 100,000
+- **Focus Area**: General
 
 ## Eligibility
-- Small and medium agricultural enterprises, agribusiness cooperatives, and youth/women-owned commercial agriculture businesses in Malawi.
+- Eligible Countries: Latest Grants And Resources For Malawi. Eligible applicants include cooperatives, farmer organizations, and women and youth-owned agricultural businesses operating in the targeted commodities and areas defined by the TRADE Programme
 
 ## Description
-The Innovation Fund Matching Grants Programme aims to commercialize smallholder agriculture by providing matching grants to commercial agribusinesses to upgrade processing infrastructure and strengthen agricultural supply chains.
+Agricultural Commercialization Innovation Fund Matching Grants Programme (Malawi) - Refer to source for full description.
 
 ## How to Apply
 - **Applying Link**: https://www.tradeprogramme.org/procurement-update
@@ -19,4 +19,5 @@ The Innovation Fund Matching Grants Programme aims to commercialize smallholder 
 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
-- **Last Verified**: 2026-09-26
+- **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
+- **Last Verified**: 2026-12-10

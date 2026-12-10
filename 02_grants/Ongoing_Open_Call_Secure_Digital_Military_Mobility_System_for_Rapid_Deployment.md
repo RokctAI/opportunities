@@ -20,4 +20,4 @@ Open Call: Secure Digital Military Mobility System for Rapid Deployment - Refer 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-21
+- **Last Verified**: 2026-12-10

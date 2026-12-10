@@ -20,4 +20,4 @@ Magic Mind AI Accelerator for Startups and Scaleups - Refer to source for full d
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-08-31
+- **Last Verified**: 2026-12-10

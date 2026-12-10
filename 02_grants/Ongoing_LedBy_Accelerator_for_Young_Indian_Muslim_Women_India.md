@@ -3,14 +3,14 @@
 ## Quick Stats
 - **Organization**: LedBy Foundation
 - **Deadline**: Ongoing
-- **Funding Amount**: Incubation Support & Seed Capital
-- **Focus Area**: Female Leadership, Startup Acceleration, Entrepreneurship
+- **Funding Amount**: Unspecified
+- **Focus Area**: General
 
 ## Eligibility
-- Indian Muslim women founders and entrepreneurs aged 18 and above launching or scaling early-stage startups.
+- Eligible Countries: India. Eligibility requires that applicants identify as Indian Muslim women, be at least 18 years of age at the time of application, reside in India for the duration of the program, commit to 100% attendance for all 12 sessions over 6 months and hold, or be in the final year of, a degree or diploma
 
 ## Description
-LedBy Accelerator is a leadership and startup incubator tailored to empower young Indian Muslim women entrepreneurs with mentorship, product-market fit guidance, and seed funding support.
+LedBy Accelerator for Young Indian Muslim Women (India) - Refer to source for full description.
 
 ## How to Apply
 - **Applying Link**: https://www.ledby.org/accelerator
@@ -19,4 +19,5 @@ LedBy Accelerator is a leadership and startup incubator tailored to empower youn
 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
-- **Last Verified**: 2026-09-26
+- **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
+- **Last Verified**: 2026-12-10

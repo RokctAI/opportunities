@@ -20,4 +20,4 @@ Entries open for Macquarie Community Resilience Prize - Refer to source for full
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-21
+- **Last Verified**: 2026-12-10

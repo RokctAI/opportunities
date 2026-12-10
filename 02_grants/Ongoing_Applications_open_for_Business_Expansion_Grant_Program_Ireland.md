@@ -1,16 +1,16 @@
 # Grant Opportunity: Applications open for Business Expansion Grant Program (Ireland)
 
 ## Quick Stats
-- **Organization**: Local Enterprise Office Waterford
+- **Organization**: Waterford Local Enterprise Office
 - **Deadline**: Ongoing
-- **Funding Amount**: Up to €150,000 (50% co-funding)
-- **Focus Area**: Business Expansion, Employment Creation, Local Business Growth
+- **Funding Amount**: up to €150,000
+- **Focus Area**: General
 
 ## Eligibility
-- Micro and small businesses in Ireland seeking to expand capacity and create employment. Funding is provided at up to 50% of eligible investment, up to €150,000.
+- Eligible Countries: Ireland. 
 
 ## Description
-The Business Expansion Grant is designed to assist businesses in expanding their enterprise beyond the initial start-up phase. It supports business development, machinery purchases, capital investments, and employment creation.
+Applications open for Business Expansion Grant Program (Ireland) - Refer to source for full description.
 
 ## How to Apply
 - **Applying Link**: https://www.localenterprise.ie/waterford/financial-supports/business-expansion-grant/
@@ -19,4 +19,5 @@ The Business Expansion Grant is designed to assist businesses in expanding their
 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
-- **Last Verified**: 2026-09-26
+- **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
+- **Last Verified**: 2026-12-10

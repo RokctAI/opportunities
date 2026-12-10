@@ -20,4 +20,4 @@ RFAs: Finishing Independent Film Production Long Documentary - Refer to source f
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-08-17
+- **Last Verified**: 2026-12-10

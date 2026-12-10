@@ -20,4 +20,4 @@ Seed to Scale Program for Startup Growth and Capital Access (India) - Refer to s
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-08-31
+- **Last Verified**: 2026-12-10

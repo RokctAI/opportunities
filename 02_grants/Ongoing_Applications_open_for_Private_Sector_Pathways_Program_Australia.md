@@ -20,4 +20,4 @@ Applications open for Private Sector Pathways Program (Australia) - Refer to sou
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-14
+- **Last Verified**: 2026-12-10

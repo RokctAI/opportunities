@@ -39,7 +39,7 @@ REQUEST TO APPOINT A SERVICE PROVIDER TO CLEAN FRONT ENTRANCE GLASS AT VHEMBE DI
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-08
+- **Last Verified**: 2026-12-10
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->

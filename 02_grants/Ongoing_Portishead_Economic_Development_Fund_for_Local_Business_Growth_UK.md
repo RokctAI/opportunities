@@ -3,14 +3,14 @@
 ## Quick Stats
 - **Organization**: North Somerset Council
 - **Deadline**: Ongoing
-- **Funding Amount**: Up to £315,000 total pool
-- **Focus Area**: Local Economic Growth, Business Expansion, Infrastructure Investment
+- **Funding Amount**: £315,000
+- **Focus Area**: General
 
 ## Eligibility
-- Commercial businesses, startups, and local enterprises based in or expanding within Portishead and Portbury, United Kingdom.
+- Eligible Countries: Latest Grants And Resources For United Kingdom. open to local businesses in Portishead and Portbury that wish to grow and create jobs
 
 ## Description
-The Portishead Economic Development Fund offers business grants to local enterprises seeking to expand operations, improve commercial property infrastructure, and create sustainable employment.
+Portishead Economic Development Fund for Local Business Growth (UK) - Refer to source for full description.
 
 ## How to Apply
 - **Applying Link**: https://n-somerset.gov.uk/my-services/north-somerset-together/portishead-economic-development-fund
@@ -19,4 +19,5 @@ The Portishead Economic Development Fund offers business grants to local enterpr
 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
-- **Last Verified**: 2026-09-26
+- **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
+- **Last Verified**: 2026-12-10

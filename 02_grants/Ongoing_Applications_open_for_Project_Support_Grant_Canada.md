@@ -20,4 +20,4 @@ Applications open for Project Support Grant (Canada) - Refer to source for full 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-08-24
+- **Last Verified**: 2026-12-10

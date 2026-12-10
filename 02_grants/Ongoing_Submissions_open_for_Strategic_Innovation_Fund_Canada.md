@@ -20,4 +20,4 @@ Submissions open for Strategic Innovation Fund (Canada) - Refer to source for fu
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-12-08
+- **Last Verified**: 2026-12-10

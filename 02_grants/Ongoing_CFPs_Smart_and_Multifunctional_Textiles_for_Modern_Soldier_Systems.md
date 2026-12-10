@@ -20,4 +20,4 @@ CFPs: Smart and Multifunctional Textiles for Modern Soldier Systems - Refer to s
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-09-21
+- **Last Verified**: 2026-12-10

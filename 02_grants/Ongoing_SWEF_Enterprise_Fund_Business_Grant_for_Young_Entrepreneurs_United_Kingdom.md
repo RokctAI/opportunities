@@ -20,4 +20,4 @@ SWEF Enterprise Fund Business Grant for Young Entrepreneurs (United Kingdom) - R
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-08-31
+- **Last Verified**: 2026-12-10
