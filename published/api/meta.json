@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-10T23:32:35.908937",
+  "last_sync": "2026-12-11T01:33:06.260453",
   "total_verified_all": 3207,
   "global_defaults": [
     "Review Tender Documents",
@@ -508,7 +508,6 @@
           "ESKOM": 196,
           "Public Works": 39,
           "Accounting Standards Board": 1,
-          "Musina Local Municipality": 12,
           "Kwadukuza Municipality": 2,
           "National Lotteries Commission": 5,
           "SALDANHA BAY MUNICIPALITY": 7,
@@ -534,6 +533,7 @@
           "Kwa-Zulu Natal - Trade and Investment KwaZulu-Natal": 1,
           "National Heritage Council of South Africa": 1,
           "Passenger Rail Agency of South Africa": 22,
+          "Musina Local Municipality": 12,
           "Eastern Cape - Health": 7,
           "Sekhukhune District Municipality": 4,
           "South African Weather Service": 5,
@@ -996,6 +996,12 @@
         "Draft detailed methodology addressing 'Total pointsfor PriceandSPECIFICGOALS' (100 pts) | 3",
         "Draft detailed methodology addressing 'SPECIFICGOALS' (20 pts) | 3",
         "Gather Trinity of Evidence (Appointment, SLA, Completion) for previous projects | 2"
+      ]
+    },
+    "musina-tender03-2026-27": {
+      "enrichment": "ADVANCED",
+      "tasks": [
+        "Confirm CIDB contractor grading '4CE OR HIGHER' is active and in good standing (stated in tender document) | 1"
       ]
     }
   }

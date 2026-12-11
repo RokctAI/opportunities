@@ -43,5 +43,4 @@ Contractor for the reconstruction of Doreen Farm, Hope Primary School access bri
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->
-- [ ] Review Tender Documents | 1
-- [ ] Prepare Initial Response | 3
+- [ ] Confirm CIDB contractor grading '4CE OR HIGHER' is active and in good standing (stated in tender document) | 1
