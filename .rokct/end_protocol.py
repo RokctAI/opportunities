@@ -1,27 +1,23 @@
-# Copyright (c) 2026 RokctAI
+# Copyright (c) 2026 ROKCT INTELLIGENCE (PTY) LTD
 #
-# Permission is hereby granted, free of charge, to any person obtaining a copy
-# of this software and associated documentation files (the "Software"), to deal
-# in the Software without restriction, including without limitation the rights
-# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-# copies of the Software, and to permit persons to whom the Software is
-# furnished to do so, subject to the following conditions:
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
 #
-# The above copyright notice and this permission notice shall be included in all
-# copies or substantial portions of the Software.
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU Affero General Public License for more details.
 #
-# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-# SOFTWARE.
+# You should have received a copy of the GNU Affero General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 # compliance-ignore-file: structural-special-dirs
 import os
 import hashlib
+import re
 import shutil
+import time
 import urllib.request
 from pathlib import Path
 
@@ -30,7 +26,7 @@ PROJECT_ROOT = Path.cwd()
 ROKCT_DIR = PROJECT_ROOT / ".rokct"
 # Pinned by tools/gen_protocol_lock.py - do not edit these constants by hand.
 # Manifest fetches are data-only, but pinning keeps them immutable too.
-PROTOCOL_REF = "48bac4e33877de630148876f6f3e88c34ce208d7"
+PROTOCOL_REF = "0b6b1875a400662c175785e8eaebca6919374341"
 GITHUB_RAW_BASE = (
     f"https://raw.githubusercontent.com/RokctAI/The-Rokct-Protocol/{PROTOCOL_REF}"
 )
@@ -87,6 +83,31 @@ def touch(path: Path):
     path.write_text("", encoding="utf-8")
 
 
+RETENTION_DAYS = {"1 month": 31, "1 week": 7}
+
+
+def prune_sessions(rokct_dir):
+    """Keep .rokct/sessions/ (the repo's scratchpad). Only when memory.md sets
+    Session Retention to 1 Month or 1 Week, delete session files older than
+    that. Forever (the default) or an unreadable setting deletes nothing."""
+    sessions = rokct_dir / "sessions"
+    memory = rokct_dir / "memory.md"
+    if not sessions.is_dir() or not memory.is_file():
+        return
+    m = re.search(
+        r"Session Retention\*\*:\s*\[([^\]]+)\]",
+        memory.read_text(encoding="utf-8"),
+    )
+    days = RETENTION_DAYS.get(m.group(1).strip().lower()) if m else None
+    if not days:
+        return
+    cutoff = time.time() - days * 86400
+    for f in sessions.rglob("*.md"):
+        if f.is_file() and f.stat().st_mtime < cutoff:
+            f.unlink()
+            print(f"[end] Pruned old session {f.name} (retention {m.group(1)})")
+
+
 def main():
     if not ROKCT_DIR.is_dir():
         print("[end] .rokct/ not found, nothing to do")
@@ -106,6 +127,8 @@ def main():
         installer_base.unlink()
         print("[end] Deleted sdk_installer_base.py (transient compose runtime fetch)")
 
+    prune_sessions(ROKCT_DIR)
+
     workflows_dir = ROKCT_DIR / "workflows"
     if workflows_dir.is_dir():
         for f in workflows_dir.iterdir():
@@ -122,6 +145,7 @@ def main():
             "active_session.txt",
             "initiate.py",
             "install_state.json",
+            ".markdownlint.json",
         ):
             print(f"[end] Kept {item_path.name} (protocol tool)")
             continue
@@ -130,6 +154,7 @@ def main():
         if item_path.is_dir():
             if item_path.name in (
                 "workflows",
+                "sessions",
                 "agent",
                 "evidence",
                 "images",

@@ -1,5 +1,23 @@
 {
-  "title": "Equity Audit Queue: 2026-12-06",
-  "pending_count": 0,
-  "files": []
+  "title": "Equity Audit Queue: 2026-12-13",
+  "pending_count": 17,
+  "files": [
+    "01_equity/1_fastercapital.md",
+    "01_equity/2_venturesouq.md",
+    "01_equity/3_wamda_capital.md",
+    "01_equity/4_shorooq_partners.md",
+    "01_equity/5_middle_east_venture_partners.md",
+    "01_equity/6_beco_capital.md",
+    "01_equity/7_vy_capital.md",
+    "01_equity/8_global_ventures.md",
+    "01_equity/9_jabbar_internet_group.md",
+    "01_equity/access_now!.md",
+    "01_equity/founded.md",
+    "01_equity/investor_statistics_in_usa_(2026).md",
+    "01_equity/key_takeaways_for_founders.md",
+    "01_equity/stage_focus.md",
+    "01_equity/total_fund_size.md",
+    "01_equity/website.md",
+    "01_equity/whos_writing_the_checks.md"
+  ]
 }
