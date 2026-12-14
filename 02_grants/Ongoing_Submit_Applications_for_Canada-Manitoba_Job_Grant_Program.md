@@ -20,4 +20,4 @@ Submit Applications for Canada-Manitoba Job Grant Program - Refer to source for 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-12-10
+- **Last Verified**: 2026-12-14

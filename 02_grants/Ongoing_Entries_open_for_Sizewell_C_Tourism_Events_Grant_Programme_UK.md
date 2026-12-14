@@ -20,4 +20,4 @@ Entries open for Sizewell C Tourism Events Grant Programme (UK) - Refer to sourc
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-12-10
+- **Last Verified**: 2026-12-14

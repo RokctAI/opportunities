@@ -20,4 +20,4 @@ Call for Companies/Suppliers: Mekong Sustainable Supply Chain Transformation and
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-10
+- **Last Verified**: 2026-12-14
