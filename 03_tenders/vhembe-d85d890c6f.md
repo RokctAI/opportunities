@@ -43,5 +43,6 @@ ADVERT - REQUEST TO APPOINT A SERVICE PROVIDER TO CLEAN FRONT ENTRANCE GLASS AT 
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->
-- [ ] Review Tender Documents | 1
-- [ ] Prepare Initial Response | 3
+- [ ] Analyze Tender Documents for specific requirements | 1
+- [ ] Identify Mandatory Compliance items | 2
+- [ ] Prepare Initial Response Proposal | 3
