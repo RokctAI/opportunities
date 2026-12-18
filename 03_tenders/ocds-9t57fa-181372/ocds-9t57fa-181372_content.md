@@ -1,0 +1,44 @@
+NTCSA TENDER PUBLICATION NOTICE
+THE SUPPLY, DELIVERY, INSTALLATION, TESTING, COMMISSIONING,
+TRAINING AND AFTER SALE SUPPORT FOR THE PERMANENT ONLINE GAS
+ANALYSERS FOR USE ON TRANSFORMERS AND REACTORS ON AN “AS AND
+WHEN” REQUIRED BASIS FOR PERIOD OF FIVE (5) YEARS FOR NTCSA.
+E3531NTCSAMWP
+TENDER NUMBER:
+TENDER ISSUE DATE: 04 DECEMBER 2026
+TENDER CLARIFICATION MEETING DATE: 11 DECEMBER 2026; 11h00
+AM SAST
+TENDER CLOSING DATE: 01 FEBRUARY 2027; 10H00 AM SAST
+
+TENDER ADVERTISEMENT LINK
+CLICK ON THE LINK BELOW TO ACCESS THE RFP
+ON THE ESKOM WEBSITE:
+:
+https://tenderbulletin.ntcsa.co.za/search?query=E3531NTCSAMWP&page=1
+
+CLARIFCATION MEETING DETAILS
+Non-compulsory clarification meeting details as follows:
+Date: 11 December 2025
+Time: 11h00
+Venue: MS Teams
+CLICK ON THE LINK BELOW TO ATTEND THE MEETING
+Click on the link below to join the Ms Teams clarification meeting.
+Microsoft Teams meeting
+Join:
+https://teams.microsoft.com/meet/3550025347051555?p=rUneY9
+TTqPs8Eoqb9g
+Meeting ID: 355 002 534 705 155 5
+Passcode: Tk3qs7Ph
+
+NTCSA Representative Details
+▪ The Employer is NTCSA
+▪ The NTCSA Representative is:
+▪ Name: Themba Ntuli
+▪ Tel: 011 800 6326
+▪ E-mail: Ntulith@ntcsa.co.za
+
+NTCSA Tender Bulletin Proof of publication
+
+NT E-tender Proof of Publication
+
+Conclusion

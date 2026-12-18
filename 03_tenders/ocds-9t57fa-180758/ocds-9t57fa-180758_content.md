@@ -1,0 +1,32 @@
+CONTACTS PERSON(S)  Supply Chain Management Unit  Enquiries:   Ms. Basadifela Gaonyadiwe  oasadifelagaonyadiwe@madibeng.gov.  ez  Tel: 012493 7805/7834  Technical Enquiry:  Ms Zanele Mpofu  Email: _  ZaneleMpofu@madibeng.gov.za  Tel: 012493 7472
+CLOSING DATE  &TIME  15 January 2027  @10h00am
+TENDER  DOCUMENT WILL  BE AVAILABLE ON  1 December 2026
+PRICE PER  DOCUMENT  R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Or  Free on E-tender   portal
+EVALUATION CRITERIA  Administrative  Compliance  Functionality  2GB,2EP,2SO  Price and Specific goals  80/20 preferential points  system.
+DESCRIPTION  Appointment for a panel of  ten (10) service providers  for maintenance of building  facilities at Madibeng Local  Municipalities as an when  months (3 years)
+TENDER  RFT115/11/2025/26
+ON
+
+Supply Chain Management Unit.  Enquiries:  Ms. Basadifela Gaonyadiwe  basadifelagaonyadiwe@madibeng.gov.e  Tel: 012 493 7805/7834  Technical Enquiry:  Ms Zanele Mpofu  ZaneleMpofu@madibeng.gov.za  Tel: 012493 7472  Supply Chain Management Unit  Enquiries:  Ms. Basadifela Gaonyadiwe  basadifelagaonyadiwe@madibeng.gov.e  Tel: 012 493 7805/7834  Technical Enquiry:  Ms Zanele Mpofu  ZaneleMpofu@madibeng.gov.za  Tel: 012 493 7472  Supply Chain Management Unit  Enquiries:  Ms. Basadifela Gaonyadiwe  oasadifelagaonyadiwe@madibeng.gov.  ez  Tel: 012 493 7805/7834  Technical Enquiry:  Mr. B. Mmutle  Email:.  bethuelmmutle@madibeng.gov.za  Tel: 012 493 7472
+15 January 2027  @10h00am  15 January 2027  @10h00am  15 January 2027  @10h00am
+1 December 2026  1 December 2026  1 December 2026
+R1500.00  Tender Document   will be available  @1st Floor Room  No.102B  Or  Free on E-tender  poorr  R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Or   Free on E-tender  pooar  R1500.00  Tender Document  will be avaitable  @1st Floor Room  No.102B  Free on E-tender  portal
+Administrative  Compliance   Functionality  Price and Specific goals  80/20 preferential points  system.  Administrative  Compliance  Functionality  Price and Specific goals  80/20 preferential points  system.  Administrative  Compfiance   Functionality  Price and Specific goals  80/20 preferential points  system.
+Appointment of panel of  three(3) service providers  for supply, delivery,   installation, repair, service   and maintenance of air-  conditioning systems at  municipal buildings for the   period of 36 months  Appointment of a service  provider for supply, delivery,   installation, repair and  service of fire equipment   and maintenance for   Madibeng Local Municipality  for a period of 36 months (3   years)  Appointment of panel of six  (6) service providers for the  repairing, maintenance and  service of all fleet of  Madibeng Local Municipality  for 36 months (3 years)
+RFT116/11/2025/26  RFT117/11/2025/26  RFT118/11/2025/26
+
+Supply Chain Management Unit  Enquiries:  Ms. Basadifela Gaonyadiwe  basadifelagaonyadiwe@madibeng.gov.  ez  Tel: 012 493 7805/7834  Technical Enquiry:  Mr. B. Mmutle  bethuelmmutle@madibeng.gov.za  Tel: 012 493 7472  Supply Chain Management Unit  Enquiries:  Ms. Basadifela Gaonyadiwe  basadifelagaonyadiwe@madibeng.gov.  Tel: 012 493 7805/7834  Technical Enquiry:  Mr. T. Martins  Email: tonymartins@madibeng.gov.za  Tel: 012 493 7472  Supply Chain Management Unit  Enquiries:  Ms.Basadifela Gaonyadiwe  pasadifelagaonyadiwe@madibeng.gov.  ez  Tel: 012 493 7805/7834  Technical Enquiry:  Technical Enquiry:  Mr. B. Mmutle  Email:  bethuelmmutle@madibeng.gov.za  Tel: 012 493 7472
+22 January 2027 @  10h00am  22 January 2027  10h00am  22 January 2027  10h00am
+1 December 2026  1 December 2026  1 December 2026
+R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Or  Free on E-tender  portal  R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Or  Free on E-tender  portal  R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Or  Free on E-tender  portal
+Administrative  Compliance  Functionality  Price and Specific goals  80/20 preferential points  system.  Administrative  Compliance  Functionality  Price and Specific goals  80/20 preferential points  system.  Administrative  Compliance  Functionality  Price and Specific goals  80/20 preferential points  system.
+Appointment of service   provider for the supply,   installation and monitoring  of a vehicle tracking   management system for :   periad of 36 months (3  years)  Appointment of a service  provider to provide armed  response, supply, install,   monitor and maintain alarm,   panic button systems   beams at Madibeng Local  Municipality for a period of  36 months (3 years) as an  when required  Appointment of a panel of  three(3) service providers  for the tyre puncture,  repairing, alignment,  replacement, battery supply   and deliver as an when   required for a period of 36  months (3 years)
+RFT119/11/2025/26  RFT120/11/2025/26  RFT121/11/2025/26
+
+Supply Chain Management Unit  Enquiries:  Ms. Basadifela Gaonyadiwe  oasadifelagaonyadiwe@madibeng.gov.  Tel: 012 493 7805/7834  Technical Enquiry:  Mr. T.Martins  Email: tonymartins@madibeng.gov.za  Tel: 012 493 7472  Supply Chain Management Unit  Enquiries:  Ms.Basadifela Gaonyadiwe  basadifelagaonyadiwe@madibeng.gov.  ez  Tel: 012 493 7805/7834  Technical Enquiry:  Mr. T.Martins  Email: tonymartins@madibeng.gov.za  Tel: 012 493 7472
+ 22 January 2027 @  10h00am  22 January 2027 @  10h00am
+1 December 2026  1 December 2026
+R1500.00  Tender Document  will be available  @1st Floor Room  No.102B  Free on E-tender  portal  R1500.00  Tender Document  will be avajlable  @1st Floor Room  No.102B  Free on E-tender  portal
+Administrative  Compliance  Functionality  Price and Specific goals  80/20 preferential points  system.  Administrative  Compliance   Functionality  Price and Specific goals  80/20 preferential points  System.
+Appointment of a service  provider to supply, install,  monitor and maintain CCTV   cameras and biometric  access control systems at  Madibeng Local Municipality  for a period of 36 months (3  years)  Appointment of panel of  eight (8) service providers  for physical security at  Madibeng Local Municipality   premises for a period of 36  months (3 years)
+RFT122/11/2025/26  RFT123/11/2025/26

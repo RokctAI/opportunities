@@ -1,0 +1,1 @@
+Tenders can be obtained via the tender helpdesk on TPWTENDER.HELPDESK@WESTERNCAPE.GOV.ZA (FREE OF CHARGE)

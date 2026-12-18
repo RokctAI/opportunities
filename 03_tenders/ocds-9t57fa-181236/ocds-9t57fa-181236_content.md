@@ -1,0 +1,57 @@
+BITOU MUNICIPALITY
+3^^ TENDER NOTICE AND INVITATION TO TENDER
+MUNICIPAL NOTICE BOARD; MUNICIPAL WEBSITE,NATIONAL e
+ADVERTISED ON:
+TENDER
+NOTICE NO: 380/2026 TENDER NO: SCM/2026/122/FIN
+Tenders are hereby invited
+RE-Advertisement -Supply &Delivery of Various Tyres for a period ending 30 June 2029
+for:
+PUBLISHED DATE: 04 December 2026 CLOSING DATE: 29 January 2027
+No later than 12H00. Tenders will be opened immediately thereafter, in public at the Bitou
+CLOSING TIME Municipality, Supply Chain Management, Shop 59, 2nd Floor, Mellville's Corner, C/o Main &
+Marine Drive, Plettenberg Bay
+AVAILABILITY OF TENDER DOCUMENTS:
+Documents will be available electronically free of charge from the following email address: scmtenders@plett.qov.za
+Printed copies of the Tender Documents will be available as from Bitou Municipality is a public recipient and can therefore be
+12h00 and thereafter, on weekdays from 07h30 until 16h30, at selected on the list given by any of the banks. By selecting
+Bitou Municipality: Supply -Chain Management, Shop 59, 2nd 'Bitou Municipality", the funds will be diverted to our new
+Floor, Melville's Corner, C/o Main & Marine Drive, Plettenberg account with Standard bank. Proof of payment will be
+Bay, at a non-refundable fee, payable to a cashier at Bitou required upon collection of Bid documents. Quotation
+Municipality Shop 54, 2nd Floor, Melville's Corner, C/o Main & Number to be used as payment reference with name of
+Marine Drive, Plettenberg Bay. payee
+Date Available: 07 December 2026 Non-refundable Fee: R150.65
+TENDER SUBMISSION RULES:
+1. Tenders are to be completed in accordance with the conditions and Tender rules contained in the Tender document.
+2. The Tender Document & supporting documents must be placed in a sealed envelope and externally endorsed WITH: THE
+TENDER NUMBER; DESCRIPTION & CLOSING DATE OF THE TENDER.
+1. Tender Documents must be deposited in the Tender Box, at the Supply Chain Management Unit, Bitou Municipality, Shop
+59, 2nd Floor, Melville's Corner, C/o Main & Marine Drive, Plettenberg Bay.
+1. Tenders may only be submitted on the Tender documentation issued by the Municipality.
+2. The Bitou Municipality does not bind itself to accept the lowest or any tender and reserves the right to accept any tender, as
+it may deem expedient.
+1. Tenderers who are not yet registered are required to register on the Municipality's Accredited Supplier Database (CSD).
+Application forms are obtainable from the website https://secure.csd.qov.za.
+1. The Municipality reserves the right to evaluate and consider offers per unit rate, per section, or in total or award a panel or
+ranking of service providers as deemed most practical, beneficial and providing the best value for money. Bidders are
+advised that all offers received will be evaluated based on the following criteria, Price, Preference (BBBEE status level of
+contributor), and Locality, in accordance with the provisions of the Preferential Procurement Regulations, 2022. The contract
+will be awarded to the highest scoring bidder/s in terms of the above evaluation criteria.
+Suppliers may claim preference points in terms of the 80/20.
+Price :80
+Tenders shall be evaluated in terms of the Bitou Preferential
+Specific Goals: (20)
+Procurement Policy, 2022
+a) B-BBEE Status Level contributor :10
+b) Promotion of Local Area Enterprises :10
+Total Points :100
+Preferential Procurement Regulations, 2022- Local Content
+N/A
+Requirement
+Site Meeting/Information Session N/A Validity Period 120
+ANY ENQUIRIES REGARDING TECHNICAL INFORMATION ANY ENQUIRIES REGARDING THE QUOTING
+MAY BE DIRECTED TO: PROCEDURE MAY BE DIRECTED TO:
+Division: Supply Chain Management Division: Supply Chain Management
+Contact Person: Ms AP Melamane Contact Person: Ms BL Nteleza
+Tel: 044 501 3413 Tel: e-mail Enquiries Only
+E-mail: amelamane@plett.gov.za E-mail: scmtenders@plett.qov.za
