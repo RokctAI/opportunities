@@ -87,13 +87,20 @@ jobs:
           fi
 
       - name: 📄 Enrich Tenders (PDF -> Markdown)
-        # Bounded: a hung/oversized PDF batch is cut off by the step
-        # timeout and must not fail the job — the sync is already pushed.
+        # Reads each tender's document (PDF, Word, Excel, zip) 6 at a time;
+        # one that runs past PDF_TENDER_TIMEOUT is killed so it can't hold
+        # up the rest. It stops starting new tenders after the time budget
+        # (150 min) and ends by itself; tenders without text go first, so
+        # whatever is left carries over to next week. The step timeout is
+        # only a backstop: the sync is already pushed.
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        timeout-minutes: 60
+        timeout-minutes: 165
         continue-on-error: true
         env:
           PULSAR_OCR_URL: http://localhost:8866
+          PDF_WORKERS: '6'
+          PDF_TENDER_TIMEOUT: '300'
+          PDF_TIME_BUDGET_SECONDS: '9000'
         run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/pdf_to_md.py
 
       - name: 🚀 Commit Enrichment Progress (PDF extraction)
