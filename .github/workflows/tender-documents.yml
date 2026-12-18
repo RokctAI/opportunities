@@ -1,0 +1,110 @@
+# Copyright (c) 2026 ROKCT INTELLIGENCE (PTY) LTD
+name: "Opportunities: Tender Documents"
+
+# Reads each tender's document (PDF, Word, Excel, zip) into <id>_content.md.
+# Tenders are date sensitive (Ray 2026-12-18): this runs every day, reads the
+# tenders closing soonest first, and when its time budget runs out with
+# tenders still waiting it starts another run of itself straight away, so
+# nothing waits for next week. The Monday sync starts it too, once the new
+# tenders are in.
+on:
+  schedule:
+    - cron: '0 4 * * *' # daily 04:00 UTC (06:00 SAST), after the Tue/Fri OCDS sync
+  workflow_dispatch:
+    inputs:
+      chain:
+        description: 'How many runs in a row came before this one today (0 = first)'
+        required: false
+        default: '0'
+
+concurrency:
+  group: tender-documents
+  cancel-in-progress: false
+
+jobs:
+  read_documents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    permissions:
+      contents: write
+      actions: write
+    # pulsar-ocr (PaddleOCR, RokctAI/core pulsar/services/ocr) reads scanned
+    # tender documents; pdf_to_md.py posts page images to it.
+    services:
+      ocr:
+        image: ghcr.io/rokctai/occultation/pulsar-ocr:latest
+        credentials:
+          username: ${{ github.actor }}
+          password: ${{ secrets.MONOREPO_PAT }}
+        ports:
+          - 8866:8866
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install Dependencies
+        run: pip install requests python-dotenv beautifulsoup4 lxml pdfplumber
+
+      - name: Initialize Protocol Skills
+        run: python .rokct/initiate.py
+
+      - name: 📋 Refresh the list of tenders without text
+        run: python .rokct/skills/.rok/opportunities_registry/scripts/registry_orchestrator/index.py
+
+      - name: 📄 Read tender documents
+        id: read
+        # 6 at a time; one that runs past PDF_TENDER_TIMEOUT is killed so it
+        # can't hold up the rest. No new tender starts after the budget
+        # (150 min); the count left over goes to the next run below.
+        timeout-minutes: 165
+        continue-on-error: true
+        env:
+          PULSAR_OCR_URL: http://localhost:8866
+          PDF_WORKERS: '6'
+          PDF_TENDER_TIMEOUT: '300'
+          PDF_TIME_BUDGET_SECONDS: '9000'
+        run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/pdf_to_md.py
+
+      - name: 📊 Refresh the published files
+        if: always()
+        run: python .rokct/skills/.rok/opportunities_registry/scripts/registry_orchestrator/index.py || echo "orchestrator failed; committing cards only"
+
+      - name: 🚀 Commit the tender texts
+        if: always()
+        run: |
+          git config --global user.name "rokctbot[bot]"
+          git config --global user.email "rokctbot@users.noreply.github.com"
+          git add 03_tenders/ .rokct/agent/todo.json published/api/ README.md
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: tender document text [skip ci]"
+            for _ in 1 2 3; do
+              git push origin main && break
+              git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+              sleep $((RANDOM % 3 + 1))
+            done
+          fi
+
+      - name: 🔁 Start another run today if tenders are left
+        # At most 8 runs in a row (about 20 hours), so a run that can't make
+        # progress never loops forever.
+        if: always() && steps.read.outputs.left != '' && steps.read.outputs.left != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEFT: ${{ steps.read.outputs.left }}
+          CHAIN: ${{ github.event.inputs.chain || '0' }}
+        run: |
+          if [ "$CHAIN" -ge 7 ]; then
+            echo "$LEFT tenders left after $((CHAIN + 1)) runs today; tomorrow's run picks them up first."
+            exit 0
+          fi
+          echo "$LEFT tenders left; starting run $((CHAIN + 2)) now."
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/tender-documents.yml/dispatches" \
+            -f ref=main -f "inputs[chain]=$((CHAIN + 1))"
