@@ -20,4 +20,4 @@ What financial mistakes deter potential investors? - Refer to source for full de
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18

@@ -39,7 +39,7 @@ REQUEST FOR THE APPOINTMENT OF AN ISDG ALIGNMENT WORKSHOP FACILITATOR
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18
 
 ## AI Checklist
 <!-- This section is populated during enrichment. -->

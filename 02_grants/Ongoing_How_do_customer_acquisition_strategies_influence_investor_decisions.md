@@ -20,4 +20,4 @@ How do customer acquisition strategies influence investor decisions? - Refer to 
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), organization
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18

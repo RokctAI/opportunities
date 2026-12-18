@@ -20,4 +20,4 @@ How do I use a business credit card wisely to support my startup? - Refer to sou
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18

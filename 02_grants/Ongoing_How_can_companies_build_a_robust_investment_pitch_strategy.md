@@ -20,4 +20,4 @@ How can companies build a robust investment pitch strategy? - Refer to source fo
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18

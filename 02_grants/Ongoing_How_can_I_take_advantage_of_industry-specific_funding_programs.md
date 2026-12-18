@@ -20,4 +20,4 @@ How can I take advantage of industry-specific funding programs? - Refer to sourc
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-14
+- **Last Verified**: 2026-12-18
