@@ -1,0 +1,236 @@
+GPX1318J
+GPX1320J
+GPX1318J
+GPX1319J
+EGDIRB
+XOB/E
+MROFTALP
+XOB/E
+MROFTALP
+H/M
+H/M
+H/M
+H/M
+SKCAHS
+TREVLUC
+XOB/E
+XOB/E
+H/M
+H/M
+H/M
+XOB/E
+SEXOB/E
+TREVLUC
+XOB/E
+KCAHS
+XOB/E
+KCAHS
+XOB/E
+KCAHS
+KCAHS
+EGDIRB
+H/M
+H/M
+H/M
+H/M
+TREVLUC
+TREVLUC
+XOB/E
+XOB/E
+H/M
+TREVLUC
+H/M
+TREVLUC
+TREVLUC
+XOB/E
+XOB/E
+XOB/E
+KNAT
+XOB/E
+H/M
+H/M
+H/M
+TREVLUC
+XOB/E
+H/M
+TREVLUC
+H/M
+TREVLUC
+PCWS
+PCWS
+PCWS
+TREVLUC
+H/M
+X +2 980 200
+X +2 980 400
+008
+47+
+Y
+006
+47+
+Y
+004
+47+
+Y
+ANNEXURE A
+02BK035J
+02BK184J
+Ptn 58
+Ptn 63
+WITFONTEIN No. 15-IR
+Ptn 64
+GPX1356J
+11LK162J
+Portion 51
+Rem of Ptn 19
+GPX1296J
+Portion 67
+11LK160J
+05ZK124J 11LK161J
+X +2 980 600
+Ptn 55
+02YK056J
+07AG118J
+GPX1359J
+Ptn 7
+M/H
+SERV 8044/2000
+R G em P o X f 1 Ptn 2 1 9 5 5 J T/ B T/ B B /T T/ B 07KK001J 02 0 Z 0 2 K 2 Z 0 Z K 0 K 0 6 0 0 J 0 5 4 J J 2 1 J n G 1 9 P P X tn 1 G 8 3 G P 2 5 X P 0 X 13 1 J 5 3 4 5 J 5J
+1 1 1 1 L
+T/ B
+L GT/ B G 0 0 6 6 8 9 J J
+0
+T/ B
+2M
+1
+A
+1
+0
+G
+2
+K
+6
+0
+J
+47J 02ZK01 0 0 1 2 0 2 J Z 0 2 Z K 2 Z K Z 0 K 0 1 K 0 0 0 0 0 9 J 0 8 J 7 J J G P X
+n
+1
+o
+3
+f
+R e
+G
+m o
+P
+f Pt X 1 3 2 1 J ROW SERV 4548/2000
+pt
+J
+GPX1353J
+9
+4
+X +2 880 800 0
+05 4
+Xn
+4
+J
+G
+P Pt
+0 8
+P
+X
+1
+3
+Portio n
+6
+G
+SERV
+A9452/1991
+Generator
+SHACKS
+GPX1206J
+Portion 6
+02YK053J
+X +2 881 000 Ptn 61
+SHACKS
+X +2 981 000
+K022J
+R
+05
+WITFONTEIN No. 15-IR
+GPX1360J
+G
+Pt
+P
+n
+X
+5
+1
+3
+284J
+03 A
+K029J
+SHACKS WITFONTEIN No. 15-IR LEGEND:
+Ptn 85
+TRANSNET OWNED LAND
+Portion 39
+SPLITS BETWEEN TRANSNET BUSINESS
+UNITS
+ptn of Rem of Ptn 19
+TRANSNET BUSINESS UNITS:
+TRANSNET
+0 FREIGHT RAIL
+6
+n SHACKS
+P t TRANSNET
+PROPERTY
+TRANSNET
+CULVERT
+02YK050J Portion 30 RAIL ENGINEERING
+OTHERS:
+Ptn 56
+DISPOSED LAND
+PRASA
+X +2 881 200
+SHACKS
+Buildings
+Tarred roads
+Gravel roads
+Encumbrance
+Ptn 10 Railway line
+SHACKS
+Fence; Security fence
+Telephone; Telephone pole
+CULVERT Pylon; Power pole; Electric box
+Rem of Ptn 19 Lamppost
+Signpost; Sign board
+Kilometer stone
+S Electric switch; Electric signal
+N
+E/BOX
+Water meter; Stopcock; Tap
+Fire hydrant; Fire extinguisher
+Stormwater catchpit; Manholes
+SHACKS Gate
+SHACKS
+ptn of Rem of Ptn 19
+PROPERTY MANAGEMENT PLAN
+X +2 981 400
+KAALFONTEIN
+SHACKS
+R 25
+Section : Germiston - Pretoria
+Compiled: P.A.N. File Ref.: ______________________
+BRIDGE Checked: T.M.M. Date: 2025-12-03
+Ptn 39
+Amended: M.N. Date: 2025-12-03
+System: WGS84/29°
+Scale: 1/1000 Revision no:
+Plan prepared by:
+TRANSNET PROPERTY GEO-SPATIAL : INLAND REGION
+Ptn 17 26TH Floor
+CARLTON CENTRE Tel: (011) 308-1047
+150 COMMISSIONER STREET Cell: (063) 623-0029
+JOHANNESBURG E-mail:
+2001 Thembinkosi.Memela@transnet.net
+PMP/JHB/KAF
+PLAN No.
