@@ -6,10 +6,16 @@ name: "Opportunities: Tender Documents"
 # tenders closing soonest first, and when its time budget runs out with
 # tenders still waiting it starts another run of itself straight away, so
 # nothing waits for next week. The Monday sync starts it too, once the new
-# tenders are in.
+# tenders are in. Each run reads for at most 40 minutes and saves what it
+# read before the next one starts, so if GitHub stops a machine (2026-12-18:
+# shut down 11 minutes in, nothing saved) only that run's work is lost. The
+# 10:00 and 16:00 runs pick up again if a chain of runs was cut short; when
+# nothing is left they finish in a minute.
 on:
   schedule:
     - cron: '0 4 * * *' # daily 04:00 UTC (06:00 SAST), after the Tue/Fri OCDS sync
+    - cron: '0 10 * * *' # 12:00 SAST, picks up a cut-short chain
+    - cron: '0 16 * * *' # 18:00 SAST, picks up a cut-short chain
   workflow_dispatch:
     inputs:
       chain:
@@ -24,7 +30,7 @@ concurrency:
 jobs:
   read_documents:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 80
     permissions:
       contents: write
       actions: write
@@ -60,15 +66,17 @@ jobs:
       - name: 📄 Read tender documents
         id: read
         # 6 at a time; one that runs past PDF_TENDER_TIMEOUT is killed so it
-        # can't hold up the rest. No new tender starts after the budget
-        # (150 min); the count left over goes to the next run below.
-        timeout-minutes: 165
+        # can't hold up the rest, and one that needs more than
+        # PDF_CHILD_MEMORY_MB fails on its own. No new tender starts after the
+        # budget (40 min); the count left over goes to the next run below.
+        timeout-minutes: 55
         continue-on-error: true
         env:
           PULSAR_OCR_URL: http://localhost:8866
           PDF_WORKERS: '6'
           PDF_TENDER_TIMEOUT: '300'
-          PDF_TIME_BUDGET_SECONDS: '9000'
+          PDF_TIME_BUDGET_SECONDS: '2400'
+          PDF_CHILD_MEMORY_MB: '2048'
         run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/pdf_to_md.py
 
       - name: 📊 Refresh the published files
@@ -93,7 +101,7 @@ jobs:
           fi
 
       - name: 🔁 Start another run today if tenders are left
-        # At most 8 runs in a row (about 20 hours), so a run that can't make
+        # At most 12 runs in a row (about 10 hours), so a run that can't make
         # progress never loops forever.
         if: always() && steps.read.outputs.left != '' && steps.read.outputs.left != '0'
         env:
@@ -101,7 +109,7 @@ jobs:
           LEFT: ${{ steps.read.outputs.left }}
           CHAIN: ${{ github.event.inputs.chain || '0' }}
         run: |
-          if [ "$CHAIN" -ge 7 ]; then
+          if [ "$CHAIN" -ge 11 ]; then
             echo "$LEFT tenders left after $((CHAIN + 1)) runs today; tomorrow's run picks them up first."
             exit 0
           fi
