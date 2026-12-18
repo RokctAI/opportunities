@@ -40,8 +40,3 @@ RFQ 52 Supply and delivery of outdoor Christmas lights
 - **Status**: ACTIVE
 - **Data Completeness**: COMPLETE
 - **Last Verified**: 2026-12-10
-
-## AI Checklist
-<!-- This section is populated during enrichment. -->
-- [ ] Review Tender Documents | 1
-- [ ] Prepare Initial Response | 3

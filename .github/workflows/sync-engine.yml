@@ -18,22 +18,11 @@ on:
 jobs:
   sync_and_orchestrate:
     runs-on: ubuntu-latest
-    # The whole job must finish comfortably inside GitHub's 6-hour default;
-    # the 2026-07-27 / 2026-08-03 runs died at that default limit mid-
-    # enrichment ("Error: The operation was canceled.") before anything
-    # was committed, discarding a fully successful OCDS sync.
-    timeout-minutes: 300
+    # Reading tender documents moved to "Opportunities: Tender Documents"
+    # (started at the end of this job), so this job only syncs and
+    # publishes; it took about 10 minutes on 2026-12-18.
+    timeout-minutes: 120
     permissions: write-all
-    # pulsar-ocr (PaddleOCR, RokctAI/core pulsar/services/ocr) reads scanned
-    # tender PDFs during enrichment; pdf_to_md.py posts page images to it.
-    services:
-      ocr:
-        image: ghcr.io/rokctai/occultation/pulsar-ocr:latest
-        credentials:
-          username: ${{ github.actor }}
-          password: ${{ secrets.MONOREPO_PAT }}
-        ports:
-          - 8866:8866
     steps:
       - uses: actions/checkout@v4
         with:
@@ -53,8 +42,8 @@ jobs:
 
       - name: 🏗️ Run Heavy Sync (Scrapers + Purge)
         # Runs on schedule, or dispatch for testing.
-        # Maintenance/purge now runs HERE, before enrichment, so expired
-        # entries are removed even if enrichment later times out.
+        # Maintenance/purge runs here, so expired entries are removed
+        # before anything else.
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           python .rokct/skills/.rok/opportunities_registry/scripts/tenders/index.py
@@ -62,16 +51,15 @@ jobs:
           python .rokct/skills/.rok/opportunities_registry/scripts/equity/equity_sync.py
           python .rokct/skills/.rok/opportunities_registry/scripts/maintenance/index.py
 
-      - name: 🚀 Commit Sync Results (before enrichment)
-        # Fetched tenders + purge results are pushed BEFORE enrichment
-        # starts, so a canceled/timed-out enrichment can never throw the
-        # sync away again.
+      - name: 🚀 Commit Sync Results
+        # Fetched tenders + purge results are pushed first, so a later
+        # failure can never throw the sync away.
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config --global user.name "rokctbot[bot]"
           git config --global user.email "rokctbot@users.noreply.github.com"
           # Publish the JSON now too, so the site gets fresh grants/equity/
-          # tenders even when enrichment later times out or is canceled
+          # tenders even if a later step fails
           # (2026-12-08: a canceled run left grants.json frozen).
           python .rokct/skills/.rok/opportunities_registry/scripts/registry_orchestrator/index.py || echo "orchestrator failed; publishing cards only"
           git add 03_tenders/ 01_equity/*.md 02_grants/ .rokct/agent/todo.json published/api/
@@ -85,49 +73,6 @@ jobs:
               sleep $((RANDOM % 3 + 1))
             done
           fi
-
-      - name: 📄 Enrich Tenders (PDF -> Markdown)
-        # Reads each tender's document (PDF, Word, Excel, zip) 6 at a time;
-        # one that runs past PDF_TENDER_TIMEOUT is killed so it can't hold
-        # up the rest. It stops starting new tenders after the time budget
-        # (150 min) and ends by itself; tenders without text go first, so
-        # whatever is left carries over to next week. The step timeout is
-        # only a backstop: the sync is already pushed.
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        timeout-minutes: 165
-        continue-on-error: true
-        env:
-          PULSAR_OCR_URL: http://localhost:8866
-          PDF_WORKERS: '6'
-          PDF_TENDER_TIMEOUT: '300'
-          PDF_TIME_BUDGET_SECONDS: '9000'
-        run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/pdf_to_md.py
-
-      - name: 🚀 Commit Enrichment Progress (PDF extraction)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: |
-          git add 03_tenders/
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore: pdf extraction progress [skip ci]"
-            for _ in 1 2 3; do
-              git push origin main && break
-              git pull --rebase origin main || { git rebase --abort || true; exit 1; }
-              sleep $((RANDOM % 3 + 1))
-            done
-          fi
-
-      - name: 📄 Enrich Tenders (Requirements Extraction)
-        # Root cause of the canceled runs: this script misread the
-        # committed dict-format todo.json as "empty" and scanned the
-        # full corpus. Fixed protocol-side (accepts the dict; bounded
-        # 200-card fallback kept as a safety net); the step timeout
-        # is a second line of defense.
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        timeout-minutes: 60
-        continue-on-error: true
-        run: python .rokct/skills/.rok/opportunities_registry/scripts/tenders/enrichment/extract_requirements.py
 
       - name: 📊 Run Fast Refresh (Orchestrator Only)
         # ALWAYS runs to keep JSON, Tags, and Dashboard in sync
@@ -144,10 +89,18 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: pdf extraction + folder migration [skip ci]"
+            git commit -m "chore: registry refresh [skip ci]"
             for _ in 1 2 3; do
               git push origin main && break
               git pull --rebase origin main || { git rebase --abort || true; exit 1; }
               sleep $((RANDOM % 3 + 1))
             done
           fi
+
+      - name: 📄 Start reading the new tenders' documents
+        # Tender Documents reads them closing soonest first and keeps
+        # starting runs the same day until none are left.
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/tender-documents.yml/dispatches" -f ref=main

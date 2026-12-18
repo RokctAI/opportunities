@@ -44,9 +44,3 @@
 ## Audit & Status
 - **Status**: ACTIVE
 - **Last Verified**: [YYYY-MM-DD]
-
-## AI Checklist
-<!-- This section is populated during enrichment. Format: - [ ] Subject | Due Date Offset (Days) -->
-- [ ] Analyze Tender Documents for specific requirements | 1
-- [ ] Identify Mandatory Compliance items | 2
-- [ ] Prepare Initial Response Proposal | 3
