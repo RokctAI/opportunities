@@ -40,8 +40,3 @@ RFQ 51 Supply and Delivery of Demolition Hammer.
 - **Status**: ACTIVE
 - **Data Completeness**: COMPLETE
 - **Last Verified**: 2026-12-10
-
-## AI Checklist
-<!-- This section is populated during enrichment. -->
-- [ ] Review Tender Documents | 1
-- [ ] Prepare Initial Response | 3
