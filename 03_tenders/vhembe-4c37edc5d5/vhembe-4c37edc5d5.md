@@ -39,4 +39,4 @@ XIGALO CHLORINA SYSTEM ADVERT
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-21

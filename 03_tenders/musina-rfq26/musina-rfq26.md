@@ -39,4 +39,4 @@ RFQ26-25-26 Replacement of Complete Mouldboard cylinder (pdf)
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-21

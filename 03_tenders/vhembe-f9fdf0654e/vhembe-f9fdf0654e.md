@@ -39,4 +39,4 @@ REQUEST FOR THE SERVICE AND REPAIR OF 08 GARAGE MOTOR DOORS AND REPLACE 08 WINDO
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-21

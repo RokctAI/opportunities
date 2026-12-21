@@ -39,4 +39,4 @@ ADVERT - REQUEST TO APPOINT A SERVICE PROVIDER TO CLEAN FRONT ENTRANCE GLASS AT 
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-21
