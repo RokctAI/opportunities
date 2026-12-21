@@ -1,16 +1,16 @@
 # RokctAI Opportunities Registry
 
 ## 🚀 Registry Status Dashboard
-*Last Updated: 2026-12-20 20:14*
+*Last Updated: 2026-12-21 03:37*
 
 | Registry | Total | New (7d) | Verified | Health |
 | :--- | :--- | :--- | :--- | :--- |
 | 🏦 **Equity** | 1206 | 1206 | 1160 | 🟢 |
 | 📜 **Grants** | 1162 | 1162 | 308 | 🟡 |
-| 🏗️ **Tenders** | 1673 | 1673 | 1673 | 🟢 |
+| 🏗️ **Tenders** | 1667 | 1667 | 1667 | 🟢 |
 | 🤝 **EEIP** | 22 | 22 | 6 | 🟡 |
 
-**Overall Progress**: `77.5%` Verified | `+4063` New Opportunities This Week | [🌐 View Live Dashboard](https://rokctai.github.io/Opportunities-Registry/)
+**Overall Progress**: `77.4%` Verified | `+4057` New Opportunities This Week | [🌐 View Live Dashboard](https://rokctai.github.io/Opportunities-Registry/)
 ## Repository Structure
 
 - **`01_equity/`**: Individual markdown cards for potential funders and investment leads.
