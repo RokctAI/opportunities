@@ -17,11 +17,11 @@
 - **Phone**:
 
 ## Source
-- **Source / Verification**: https://www.failory.com/blog/venture-capital-firms-south-africa
-- **Notes**: Formerly known as Founders Factory Africa. Provides capital and venture engineering. Discovered via equity sync from failory_za.md. Note: Website (54collective.vc) currently returns SSL error 526.
+- **Source / Verification**: https://weetracker.com/2026/05/18/africa-founders-ventures-liquidation-final/
+- **Notes**: Formerly known as Founders Factory Africa. Has stopped working: its non-profit parent, Africa Founders Ventures, is being wound up, after the High Court in Johannesburg allowed no appeal in May 2026, and its website is off.
 
 ## Audit & Status
-- **Status**: ACTIVE
+- **Status**: INACTIVE
 - **Verification Status**: VERIFIED
-- **Last Verified**: 2026-10-17
+- **Last Verified**: 2026-12-26
 ---

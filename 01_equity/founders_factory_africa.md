@@ -17,11 +17,11 @@
 - **Phone**:
 
 ## Source
-- **Source / Verification**: https://www.foundersfactory.africa/
-- **Notes**: Pan-African tech venture development and investment firm (now 54 Collective).
+- **Source / Verification**: https://weetracker.com/2026/05/18/africa-founders-ventures-liquidation-final/
+- **Notes**: Pan-African tech venture development and investment firm (renamed 54 Collective in 2024, which has stopped working).
 
 ## Audit & Status
-- **Status**: ACTIVE
+- **Status**: INACTIVE
 - **Verification Status**: VERIFIED
-- **Last Verified**: 2026-10-17
+- **Last Verified**: 2026-12-26
 ---
