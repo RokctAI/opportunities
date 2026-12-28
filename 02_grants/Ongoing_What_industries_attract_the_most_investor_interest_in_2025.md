@@ -20,4 +20,4 @@ What industries attract the most investor interest in 2025? - Refer to source fo
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount, organization
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

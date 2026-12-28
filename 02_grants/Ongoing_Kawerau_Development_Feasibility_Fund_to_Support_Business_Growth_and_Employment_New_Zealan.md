@@ -20,4 +20,4 @@ Kawerau Development Feasibility Fund to Support Business Growth and Employment (
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified)
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

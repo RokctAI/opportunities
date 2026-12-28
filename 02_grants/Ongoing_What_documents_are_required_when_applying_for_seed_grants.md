@@ -20,4 +20,4 @@ What documents are required when applying for seed grants? - Refer to source for
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount, organization
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

@@ -20,4 +20,4 @@ What types of grants are available for small businesses? - Refer to source for f
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

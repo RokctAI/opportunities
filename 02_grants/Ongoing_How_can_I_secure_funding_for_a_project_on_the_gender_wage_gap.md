@@ -20,4 +20,4 @@ How can I secure funding for a project on the gender wage gap? - Refer to source
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

@@ -20,4 +20,4 @@ How do I pitch my business idea to potential investors? - Refer to source for fu
 ## Audit & Status
 - **Verification Status**: UNVERIFIED
 - **Data Completeness**: INCOMPLETE — missing: deadline ('Ongoing' is an extraction fallback, not verified), funding amount, organization
-- **Last Verified**: 2026-12-18
+- **Last Verified**: 2026-12-28

@@ -39,4 +39,4 @@ CHEMICAL SHEDDING ROOF AT DAMANI ADVERT
 ## Audit & Status
 - **Status**: ACTIVE
 - **Data Completeness**: INCOMPLETE — missing: closing date
-- **Last Verified**: 2026-12-21
+- **Last Verified**: 2026-12-28
