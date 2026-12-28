@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-04
 - **Funding Amount**: EUR 5 million
 - **Focus Area**: General
+- **Countries**: Croatia
 
 ## Eligibility
 - Eligible Countries: Croatia. eligibility conditions regarding implementation readiness, partnerships, duration, and cost limits

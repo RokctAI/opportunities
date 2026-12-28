@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: maximum of $5,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include registered farms operating under the Farm Registration Act as well as Mi’kmaq conducting farming activities within Mi’kmaw communities

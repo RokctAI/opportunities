@@ -5,6 +5,7 @@
 - **Deadline**: 2030-09-30
 - **Funding Amount**: $75 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. 

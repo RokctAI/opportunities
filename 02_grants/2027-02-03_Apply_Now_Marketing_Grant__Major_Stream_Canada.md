@@ -5,6 +5,7 @@
 - **Deadline**: 2027-02-03
 - **Funding Amount**: Up to 50% of approved project budget, max $25,000 per applicant per fiscal year
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligibility extends to corporations, groups such as recording or performing musicians, non-profits, collectives, and individuals, provided they meet residency, taxation, and operational requirements within Saskatchewan

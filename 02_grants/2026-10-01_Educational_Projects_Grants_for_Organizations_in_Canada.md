@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-01
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Canadian not-for-profit organizations, artist collectives, registered private businesses operating primarily in Canada, and Canadian chartered educational institutions

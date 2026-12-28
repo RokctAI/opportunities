@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: CAD 200,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Canadian municipal governments such as towns, cities, districts, regions, and local boards

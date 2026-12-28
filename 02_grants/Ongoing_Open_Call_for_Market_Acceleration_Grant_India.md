@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to ₹10 lakhs
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. eligibility requirements specified under the scheme guidelines

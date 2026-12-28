@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-21
 - **Funding Amount**: up to $35,000 or 50% of total eligible project expenses (whichever is less) per fiscal year
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada (Saskatchewan-based applicants).

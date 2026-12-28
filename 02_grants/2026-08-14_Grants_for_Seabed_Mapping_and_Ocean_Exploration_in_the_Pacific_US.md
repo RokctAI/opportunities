@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: $7,000,000 total estimated; award range $2,000,000 to $7,000,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include U.S.-based nonprofit organizations (with or without 501(c)(3) status), for-profit businesses, educational institutions, think tanks, and civil society organizations; projects focus on Pacific Island Countries

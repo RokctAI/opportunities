@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-24
 - **Funding Amount**: up to AUD 5,000 per project
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Northern Territory). Local developers pursuing early-stage development of innovative digital games via micro-prototypes

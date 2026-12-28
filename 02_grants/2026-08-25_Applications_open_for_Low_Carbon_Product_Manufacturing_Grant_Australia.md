@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-25
 - **Funding Amount**: up to $100 million,
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. open to businesses based in NSW, elsewhere in Australia, or internationally

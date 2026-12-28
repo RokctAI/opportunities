@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-27
 - **Funding Amount**: funding of up to €600,000,
 - **Focus Area**: General
+- **Countries**: Belgium, Canada, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Belgium, Canada, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Latest Grants And Resources In Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom. 

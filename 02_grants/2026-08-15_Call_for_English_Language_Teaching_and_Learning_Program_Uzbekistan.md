@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-15
 - **Funding Amount**: $200,000 to $500,000 per award ($500,000 total pool)
 - **Focus Area**: General
+- **Countries**: Uzbekistan
 
 ## Eligibility
 - Eligible Countries: Uzbekistan. Eligible applicants include nonprofit organizations, civil society organizations, think tanks, public international organizations, and governmental institutions

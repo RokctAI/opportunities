@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: 150,000 eur
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Austria. Eligible applicants include small and medium-sized enterprises and startups, with applications accepted on an ongoing basis

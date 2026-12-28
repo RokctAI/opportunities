@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Hungary
 
 ## Eligibility
 - Eligible Countries: Hungary. Eligible applicants include legal entities registered in Hungary or entities from the European Economic Area with a branch office in Hungary, including eligible businesses, higher education institutions, budgetary institutions, and research and knowledge-dissemination organisations

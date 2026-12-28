@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-26
 - **Funding Amount**: CAD
 - **Focus Area**: General
+- **Countries**: Canada, Japan
 
 ## Eligibility
 - Eligible Countries: Canada, Japan. 

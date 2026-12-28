@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-04
 - **Funding Amount**: Cash prizes (amount unspecified); applicants must not have raised more than €50,000 in prior equity or grants
 - **Focus Area**: General
+- **Countries**: Cyprus
 
 ## Eligibility
 - Eligible Countries: Cyprus. Concept/idea or MVP-stage teams of 2+ members (at least one Cyprus resident, all 18+); winners must register the company in Cyprus; existing companies must be Cyprus-registered and under 5 years old

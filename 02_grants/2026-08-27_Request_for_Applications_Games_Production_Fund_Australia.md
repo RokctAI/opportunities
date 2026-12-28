@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-27
 - **Funding Amount**: up to $100,000 per grant
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Australian independent gamemakers and game studios; incorporated companies with central management in Australia, holding an ABN; early-stage prototype required; game budget under $500,000; sole traders, trusts, and public companies ineligible

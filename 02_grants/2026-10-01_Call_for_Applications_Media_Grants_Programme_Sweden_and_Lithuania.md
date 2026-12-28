@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-01
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Lithuania, Sweden
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Lithuania, Sweden. 

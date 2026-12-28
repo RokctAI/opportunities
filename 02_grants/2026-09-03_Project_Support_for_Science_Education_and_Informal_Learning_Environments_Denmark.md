@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-03
 - **Funding Amount**: up to DKK 53 million
 - **Focus Area**: General
+- **Countries**: Denmark
 
 ## Eligibility
 - Eligible Countries: Denmark. Eligible applicants include organisations, institutions, educational establishments, science activity centres, museums, universities, university colleges, and other relevant entities capable of implementing projects within the scope of the call

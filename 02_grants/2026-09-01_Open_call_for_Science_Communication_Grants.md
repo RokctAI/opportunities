@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: DKK 200,000
 - **Focus Area**: General
+- **Countries**: Denmark, Faroe Islands, Greenland
 
 ## Eligibility
 - Eligible Countries: Denmark, Latest Grants And Resources In Faroe Islands, Latest Grants And Resources In Greenland. open to independent communicators, public institutions, private companies, and non-profit organizations based in Denmark, Greenland, and the Faroe Islands

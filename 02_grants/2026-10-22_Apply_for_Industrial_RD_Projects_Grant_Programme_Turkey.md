@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-22
 - **Funding Amount**: maximum 20 million TL per project; funding rate 75% for a company's first five supported projects, 60% for subsequent projects
 - **Focus Area**: General
+- **Countries**: Turkey
 
 ## Eligibility
 - Eligible Countries: Turkey.

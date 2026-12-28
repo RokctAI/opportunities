@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-02
 - **Funding Amount**: Up to £20,000 for a 4-month co-design process
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom (delivery must occur in England). Registered charities, companies, statutory bodies, or Community Interest Companies delivering targeted interventions for children and young people aged 10–18 (up to 19 in SEND settings)

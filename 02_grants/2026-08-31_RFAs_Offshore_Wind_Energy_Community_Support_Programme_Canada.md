@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Up to $10,000 per fiscal year per applicant
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Indigenous communities/governments, Tribal Councils, national/regional Indigenous councils, Indigenous majority-owned organizations, and legally incorporated Canadian for-profit and not-for-profit entities (development corporations, research and industry associations) operating in specified offshore areas.

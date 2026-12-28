@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-02
 - **Funding Amount**: €14 million
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. Eligible applicants include industrial companies and industry-related service companies of any size with an operational center in the Basque Country

@@ -5,6 +5,7 @@
 - **Deadline**: 2030-10-31
 - **Funding Amount**: €300,000
 - **Focus Area**: General
+- **Countries**: Malta
 
 ## Eligibility
 - Eligible Countries: Malta. Eligibility Criteria You are eligible for the Support for the Rental and acquisition of Industrial Space scheme if you are a limited liability company, a partnership, cooperative or a self-employed

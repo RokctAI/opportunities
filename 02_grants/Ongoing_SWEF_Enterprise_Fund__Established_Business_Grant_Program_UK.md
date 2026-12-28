@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: funding of up to £2,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. open to individuals aged 18 to 30 who live in Somerset, North Somerset, or Bath and North East Somerset and are running a business that has been trading for less than two years

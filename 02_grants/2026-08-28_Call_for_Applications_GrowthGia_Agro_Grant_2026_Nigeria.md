@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-28
 - **Funding Amount**: ₦1,000,000 per beneficiary (₦5,000,000 total fund)
 - **Focus Area**: General
+- **Countries**: Nigeria
 
 ## Eligibility
 - Eligible Countries: Nigeria. Eligible applicants include operational farmers based in Nigeria, farmers with an existing and active farming business, business owners with an active LinkedIn profile, and applicants connected with GrowthGia on LinkedIn

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Portugal
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Portugal. Eligibility Criteria Startups and national SMEs Public and private entities in Portugal

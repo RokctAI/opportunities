@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $10,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligibility is limited to entrepreneurs or small businesses with fewer than 20 full-time employees working on technology or digital gaming projects

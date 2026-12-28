@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to €150,000
 - **Focus Area**: General
+- **Countries**: Ireland
 
 ## Eligibility
 - Eligible Countries: Ireland. 

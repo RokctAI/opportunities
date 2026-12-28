@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to ₹10 lakhs (Idea Grant up to ₹3 lakhs; Productization Grant up to ₹7 lakhs)
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. 

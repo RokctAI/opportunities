@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-26
 - **Funding Amount**: 500,000 eur
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Chile, Lithuania, South Africa, Spain, Turkey, Ukraine
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Chile, Latest Grants And Resources In Lithuania, South Africa, Spain, Turkey, Ukraine. eligibility and project scope

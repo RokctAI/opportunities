@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-11
 - **Funding Amount**: Total programme budget EUR 80 million; up to EUR 20 million for leading companies plus EUR 50 million for ecosystem partners (Category 1), up to EUR 10 million / EUR 25 million (Category 2); higher caps for previously funded companies with increased R&D commitments
 - **Focus Area**: General
+- **Countries**: Finland
 
 ## Eligibility
 - Eligible Countries: Finland (companies must make R&D investments in Finland). Open to all industries and R&D topics, with no restrictions on sector participation; globally operating companies with capacity for substantial additional R&D investments

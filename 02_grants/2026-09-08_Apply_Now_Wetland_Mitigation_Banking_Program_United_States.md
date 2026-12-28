@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-08
 - **Funding Amount**: $100,000 to $1,000,000 per award ($3 million total program funding)
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include private institutions of higher education, public and state-controlled institutions of higher education, nonprofit organizations with or without 501(c)(3) status, for-profit organizations other than small businesses, small businesses, county governments, city or township governments, state governments, special district governments, Native American tribal organizations other than federally recognized tribal governments, and federally recognized Native American tribal governments

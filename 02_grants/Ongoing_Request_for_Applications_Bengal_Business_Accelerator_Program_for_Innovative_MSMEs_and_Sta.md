@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility Criteria Any Innovative MSME & Startups from West Bengal that is incorporated as Pvt ltd Company/LLP under Section 2(68) of the Companies Act, 2013 The enterprise must have been in operation for no more than 5 years The enterprise should either be based within West Bengal or have an interest in establishing operations in West Bengal The enterprise must address a problem/gap in an innovative manner For more information, visit IIMCIP

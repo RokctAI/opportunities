@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: £13.2 billion
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. Eligible applicants include high-potential Canadian cybersecurity startups and scale-ups with validated and differentiated technology, a defined UK or international market entry strategy, identified partners or clients, and experienced leadership teams

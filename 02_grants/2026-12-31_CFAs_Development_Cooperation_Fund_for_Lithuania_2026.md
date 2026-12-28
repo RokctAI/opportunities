@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to EUR 300,000
 - **Focus Area**: General
+- **Countries**: Lithuania
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Lithuania. Eligible applicants include companies registered in Lithuania, Ukrainian partner companies, consortia involving Lithuanian and Ukrainian partners, and certain non-governmental organisations, research institutions, and educational institutions working with business-oriented activities

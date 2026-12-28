@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-17
 - **Funding Amount**: $750,000,
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include state governments, county governments, city or township governments, special district governments, Native American tribal governments (Federally recognized), Native American tribal organizations (other than Federally recognized tribal governments), public and private institutions of higher education, public and state-controlled institutions of higher education, independent school districts, public housing authorities and Indian housing authorities, nonprofits with or without 501(c)(3) status (other than institutions of higher education), small businesses, and for-profit organizations other than small businesses

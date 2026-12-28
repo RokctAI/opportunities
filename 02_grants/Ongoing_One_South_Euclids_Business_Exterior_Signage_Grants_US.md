@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to $5,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligibility Criteria Eligible Applicants: Locally owned businesses

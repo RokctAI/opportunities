@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-31
 - **Funding Amount**: up to $15,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include owners and tenants of commercial properties and mixed-use commercial buildings, including existing businesses and properties undergoing accessibility-related upgrades or adaptive reuse

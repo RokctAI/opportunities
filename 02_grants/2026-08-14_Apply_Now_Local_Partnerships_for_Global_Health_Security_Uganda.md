@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: $5 million total program funding
 - **Focus Area**: General
+- **Countries**: Uganda
 
 ## Eligibility
 - Eligible Countries: Uganda. Eligible applicants include government agencies, higher education institutions, nonprofit organizations, private institutions, for-profit organizations, small businesses , tribal organizations, and foreign entities

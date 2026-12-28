@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: $100 million total across six initiatives (individual initiatives $10–25 million)
 - **Focus Area**: General
+- **Countries**: Egypt
 
 ## Eligibility
 - Eligible Countries: Egypt. Eligibility for this opportunity is open to organizations that can operate legally in Egypt, including not-for-profit organizations (such as think tanks and NGOs), public and private educational institutions, for-profit organizations, public international organizations, and governmental institutions

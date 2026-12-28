@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Maldives
 
 ## Eligibility
 - Eligible Countries: Maldives. Guesthouses legally registered under the Maldives Companies Act with a valid Ministry of Tourism operating license, 12+ months continuous operation, active travel-platform listing, and tax compliance; individual nominees must be Maldivian nationals.

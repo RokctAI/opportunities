@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-16
 - **Funding Amount**: £2.5 million
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. Eligibility Criteria Your project must: Be late stage R&D targeting direct commercialisation at the end of the project

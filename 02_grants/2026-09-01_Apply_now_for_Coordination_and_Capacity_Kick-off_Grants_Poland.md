@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: €150,000,
 - **Focus Area**: General
+- **Countries**: Poland
 
 ## Eligibility
 - Eligible Countries: Poland. open to Polish researchers, especially those at early career stages

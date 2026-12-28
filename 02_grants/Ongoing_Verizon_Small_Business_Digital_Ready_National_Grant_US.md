@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $10,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. eligibility requirements are met, and finalists are selected on a monthly basis throughout the programme period

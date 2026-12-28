@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: EUR 25 million
 - **Focus Area**: General
+- **Countries**: Albania, Bosnia And Herzegovina, Kosovo, Macedonia, Montenegro, Serbia
 
 ## Eligibility
 - Eligible Countries: Albania, Bosnia And Herzegovina, Latest Grants And Resources In Kosovo, Macedonia, Montenegro, Serbia. 

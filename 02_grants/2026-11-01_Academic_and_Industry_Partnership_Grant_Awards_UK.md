@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-01
 - **Funding Amount**: £15,000–£50,000 (up to £100,000 in exceptional cases)
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. 

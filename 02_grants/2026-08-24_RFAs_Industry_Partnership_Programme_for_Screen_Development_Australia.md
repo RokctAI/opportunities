@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-24
 - **Funding Amount**: up to $15,000 per application
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Northern Territory). Australian citizens/NT residents (18+) and NT-based companies with capacity to complete the proposed project

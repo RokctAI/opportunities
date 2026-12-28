@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: €5,000
 - **Focus Area**: General
+- **Countries**: Ireland
 
 ## Eligibility
 - Eligible Countries: Ireland. eligibility limited to independent businesses as determined by the Council

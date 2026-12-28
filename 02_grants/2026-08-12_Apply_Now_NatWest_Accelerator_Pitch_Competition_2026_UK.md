@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-12
 - **Funding Amount**: £100,000 prize pool per live final (£70,000 first, £20,000 second, £10,000 third)
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. Open to UK-registered Limited Companies incorporated for up to 5 years, generating up to £1 million in revenue; applicants must be 18+ UK residents and part of the NatWest Accelerator App Community

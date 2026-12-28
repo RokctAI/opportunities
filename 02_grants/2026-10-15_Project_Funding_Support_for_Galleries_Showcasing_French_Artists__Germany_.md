@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-15
 - **Funding Amount**: €1,000 to €2,000 per grant (maximum 50% of total project budget)
 - **Focus Area**: supporting exhibitions featuring contemporary visual artists, promoting the French art scene in Germany, strengthening collaborations between galleries and artists, and supporting monographic exhibitions by emerging artists
+- **Countries**: Germany
 
 ## Eligibility
 - Eligible Countries: Germany (galleries must be based there).

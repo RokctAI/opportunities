@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Bosnia And Herzegovina
 
 ## Eligibility
 - Eligible Countries: Bosnia And Herzegovina. eligibility criteria and instructions for completing the application

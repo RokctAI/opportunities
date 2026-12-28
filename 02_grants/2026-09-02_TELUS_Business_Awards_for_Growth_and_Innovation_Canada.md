@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-02
 - **Funding Amount**: up to $125,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Canadian businesses that are legally registered, operational, revenue-generating, and employ between 1 and 100 employees

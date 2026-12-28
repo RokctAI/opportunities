@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: €15,000
 - **Focus Area**: General
+- **Countries**: Aruba, Bonaire Sint Eustatius And Saba, Curacao, Netherlands, Sint Maarten Dutch Part
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Aruba, Latest Grants And Resources In Bonaire Sint Eustatius And Saba, Latest Grants And Resources In Curacao, Netherlands, Latest Grants And Resources In Sint Maarten Dutch Part. 

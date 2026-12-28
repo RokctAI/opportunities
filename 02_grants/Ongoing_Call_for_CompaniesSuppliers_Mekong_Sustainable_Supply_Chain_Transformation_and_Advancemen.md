@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Cambodia, Laos, Myanmar, Thailand, Vietnam
 
 ## Eligibility
 - Eligible Countries: Cambodia, Laos, Myanmar, Thailand, Vietnam. Eligibility Criteria Companies/Suppliers in automotive, textile, and agriculture & food processing sectors from Cambodia, Lao PDR, Myanmar, Thailand, and Vietnam

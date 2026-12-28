@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to $10,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. eligibility criteria, K-12 schools and post-secondary institutions funded by provincial/federal sources, federal, provincial, and territorial government, and federal and provincial crown corporations and agencies are not eligible

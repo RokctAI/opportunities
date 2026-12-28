@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: R100,000 for the national winner (R50,000 cash prize plus R50,000 mentorship voucher); additional prizes for runners-up
 - **Focus Area**: General
+- **Countries**: South Africa
 
 ## Eligibility
 - Eligible Countries: South Africa. open to aspiring young entrepreneurs who enter the SME Toolkit SA Competition, attend the required workshop, and submit a complete business plan by the stated deadline to be considered for judging

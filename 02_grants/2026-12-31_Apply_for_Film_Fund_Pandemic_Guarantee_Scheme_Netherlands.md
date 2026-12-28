@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: €1,000,000 pool
 - **Focus Area**: Audiovisual & Film Production Guarantee
+- **Countries**: Netherlands
 
 ## Eligibility
 - Open to registered companies, startups, SMEs, and private sector ventures.

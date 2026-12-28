@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Up to $10,000 for fixed premises businesses; up to $2,500 for mobile businesses (50:50 co-contribution)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Northern Territory). Territory enterprises (for-profit or not-for-profit), landowners, landlords, or bodies corporate under the NT Unit Titles Act 1975 that own/lease business premises or operate a mobile business in the NT.

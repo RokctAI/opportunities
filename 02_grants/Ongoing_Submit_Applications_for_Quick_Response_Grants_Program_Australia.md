@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: funding of up to $5,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. 

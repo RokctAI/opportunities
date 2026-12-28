@@ -5,6 +5,7 @@
 - **Deadline**: 2027-02-05
 - **Funding Amount**: No fixed amount (applications under $100,000 assessed monthly; over $100,000 reviewed quarterly)
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand (Gisborne District / Tairāwhiti region). Applicants must be a legal entity such as a trust, company, or incorporated society, or equivalent.

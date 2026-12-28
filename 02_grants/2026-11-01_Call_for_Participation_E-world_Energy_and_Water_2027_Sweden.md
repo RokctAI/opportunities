@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-01
 - **Funding Amount**: SEK 25,000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Sweden. 

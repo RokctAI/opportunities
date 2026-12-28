@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: AUD 10,000 to AUD 50,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include Australian-based incorporated legal entities that are not-for-profit organisations, Aboriginal Community Controlled Organisations, or Aboriginal and Torres Strait Islander corporations

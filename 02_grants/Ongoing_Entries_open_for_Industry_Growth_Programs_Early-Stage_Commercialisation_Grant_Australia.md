@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $50,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. eligibility and the likelihood of success for prospective applicants

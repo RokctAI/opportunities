@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-11
 - **Funding Amount**: €5,000
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. open to a wide range of participants, including companies, associations, clubs, NGOs, municipalities, schools, educational institutions, artists, researchers, and private individuals

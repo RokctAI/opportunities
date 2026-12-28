@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-25
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Canada, Chile, Estonia, Germany, Lithuania, Netherlands, Singapore, South Africa, South Korea, Spain, Sweden, Switzerland, Turkey
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Canada, Chile, Latest Grants And Resources In Estonia, Germany, Latest Grants And Resources In Lithuania, Netherlands, Singapore, South Africa, South Korea, Spain, Sweden, Switzerland, Turkey. 

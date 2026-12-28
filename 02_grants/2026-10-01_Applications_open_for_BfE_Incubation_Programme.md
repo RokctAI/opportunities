@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-01
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: legal establishment required in Africa, Asia, Latin America, or the Middle East
 
 ## Eligibility
 - Eligible Countries: legal establishment required in Africa, Asia, Latin America, or the Middle East.

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-30
 - **Funding Amount**: $2,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. 

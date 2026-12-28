@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: maximum of $5 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. 

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-30
 - **Funding Amount**: EUR 7,500,000 total (max EUR 3,000,000 per project)
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. 

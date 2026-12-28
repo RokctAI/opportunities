@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-17
 - **Funding Amount**: Funding of up to SEK 1,500,000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. Eligible applicants include collaborative consortia with at least three actors, such as experts, policy actors, and other stakeholders involved in the battery value chain

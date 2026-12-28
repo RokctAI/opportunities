@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: £1,000–£10,000 per project
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom (within 15 miles of the LNER route in England or Scotland). Open to registered charities, community groups, CICs, co-operative societies, limited companies, community rail partnerships, business partnerships, and schools (extracurricular projects only); annual income £10,000–£1 million.

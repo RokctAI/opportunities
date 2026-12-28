@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to €1,000,000
 - **Focus Area**: General
+- **Countries**: Netherlands
 
 ## Eligibility
 - Eligible Countries: Netherlands. 

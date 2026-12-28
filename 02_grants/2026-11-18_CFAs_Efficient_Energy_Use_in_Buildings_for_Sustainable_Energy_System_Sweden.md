@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-18
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. open to companies, industry organisations, municipalities, public organisations, universities, colleges, and research institutes, with strong emphasis on cross-sector collaboration

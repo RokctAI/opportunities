@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-05
 - **Funding Amount**: EUR
 - **Focus Area**: General
+- **Countries**: Slovak Republic
 
 ## Eligibility
 - Eligible Countries: Slovak Republic. Eligible applicants include public or private entities, commercial or non-commercial organisations, and non-governmental organisations that are legal entities established in participating countries

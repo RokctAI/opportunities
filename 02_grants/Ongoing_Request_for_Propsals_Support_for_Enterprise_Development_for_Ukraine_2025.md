@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: NOK 100 million
 - **Focus Area**: General
+- **Countries**: Ukraine
 
 ## Eligibility
 - Eligible Countries: Ukraine. Eligibility Criteria Any commercial organisations may apply

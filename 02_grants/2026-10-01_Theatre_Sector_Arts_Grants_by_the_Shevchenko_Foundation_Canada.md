@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-01
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Canadian not-for-profit organizations, artist collectives, registered private businesses operating primarily in Canada, educational institutions, and amateur or professional theatre groups governed by a board or responsible body

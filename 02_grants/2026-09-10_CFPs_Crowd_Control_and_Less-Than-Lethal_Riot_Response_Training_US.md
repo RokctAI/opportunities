@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-10
 - **Funding Amount**: $1,600,000,
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include U

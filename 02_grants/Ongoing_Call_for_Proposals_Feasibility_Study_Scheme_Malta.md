@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: budget of €2,000,000
 - **Focus Area**: General
+- **Countries**: Malta
 
 ## Eligibility
 - Eligible Countries: Malta. Eligible applicants include micro, small, medium-sized, and small mid-cap enterprises engaged in an economic activity, regardless of legal form, provided they meet the necessary legal registration requirements under Maltese law

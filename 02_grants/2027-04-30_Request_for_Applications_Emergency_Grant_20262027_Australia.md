@@ -5,6 +5,7 @@
 - **Deadline**: 2027-04-30
 - **Funding Amount**: funding of up to $2,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include not-for-profit community groups, incorporated organisations, social enterprises and businesses

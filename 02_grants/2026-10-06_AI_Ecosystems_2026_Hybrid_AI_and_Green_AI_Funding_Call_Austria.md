@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-06
 - **Funding Amount**: maximum of €1 million,
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. eligibility requirements

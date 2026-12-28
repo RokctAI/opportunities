@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Bahrain, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Palestinian Territories, Qatar, Saudi Arabia, Syria, United Arab Emirates, Yemen
 
 ## Eligibility
 - Eligible Countries: Bahrain, Iran, Iraq, Israel, Jordan, Latest Grants And Resources In Kuwait, Lebanon, Oman, Latest Grants And Resources In Palestinian Territories, Qatar, Saudi Arabia, Syria, United Arab Emirates, Yemen. 

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-10
 - **Funding Amount**: AUD $1 million to $5 million (GST exclusive), 1:1 co-contribution basis
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include new or established tourism operators that can demonstrate active tourism operations in Queensland, hold an Australian Business Number, and are registered for GST at the time of application

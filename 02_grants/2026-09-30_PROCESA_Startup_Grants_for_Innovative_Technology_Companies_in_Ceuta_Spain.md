@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: €300,000,
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. Eligibility is restricted to startups located in Ceuta that have successfully completed a business acceleration programme lasting at least four months

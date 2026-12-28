@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: £315,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources For United Kingdom. open to local businesses in Portishead and Portbury that wish to grow and create jobs

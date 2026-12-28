@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Brazil, Czech Republic, Germany, Luxembourg, Turkey
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Brazil, Czech Republic, Germany, Luxembourg, Turkey. 

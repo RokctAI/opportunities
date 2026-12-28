@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-08
 - **Funding Amount**: minimum $20,000 for new entrants; no maximum specified
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada (British Columbia only).

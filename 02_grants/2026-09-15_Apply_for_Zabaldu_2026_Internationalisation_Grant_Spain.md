@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: Up to €75,000 per company (up to 70% of approved project expenditure); total programme budget €13.6 million
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. Eligible applicants include SMEs with their own legal personality and production facilities in the Basque Country that were established before the call for applications entered into force

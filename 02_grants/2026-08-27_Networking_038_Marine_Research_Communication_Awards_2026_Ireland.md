@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-27
 - **Funding Amount**: €400 to €4,000 depending on category (conference/workshop hosting €2,000-€4,000; event attendance/training €400-€2,000; research communication €500-€3,000)
 - **Focus Area**: General
+- **Countries**: Ireland
 
 ## Eligibility
 - Eligible Countries: Ireland. Eligibility for these awards is open to legal entities based on the island of Ireland, including higher education institutions, research institutes, small and medium enterprises ( SMEs ), and NGOs with relevant scientific and technical expertise

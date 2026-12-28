@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-24
 - **Funding Amount**: up to AUD 30,000 per application
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include Australian citizens who are Northern Territory residents and are at least 18 years of age, as well as Northern Territory-based companies

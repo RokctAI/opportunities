@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. open to national and international biostartups, academic entrepreneurs, and companies seeking to advance their biotechnology research and innovation initiatives

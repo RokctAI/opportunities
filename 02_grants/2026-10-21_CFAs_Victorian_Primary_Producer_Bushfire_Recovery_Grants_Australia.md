@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-21
 - **Funding Amount**: up to $75,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. 

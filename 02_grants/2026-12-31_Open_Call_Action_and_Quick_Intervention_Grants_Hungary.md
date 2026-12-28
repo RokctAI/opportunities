@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: €1,000
 - **Focus Area**: General
+- **Countries**: Hungary
 
 ## Eligibility
 - Eligible Countries: Hungary. Eligible applicants include civil society organisations established in Hungary that are non-profit voluntary organisations or informal citizens’ groups with non-commercial purposes

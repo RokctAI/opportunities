@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-08
 - **Funding Amount**: Up to $100,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include businesses operating in Australia as sole traders, partnerships , trusts, or companies that hold an active Australian Business Number and are registered with the Australian Taxation Office

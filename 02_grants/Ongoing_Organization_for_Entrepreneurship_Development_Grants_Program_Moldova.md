@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Moldova Republic Of
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Moldova Republic Of. Eligibility is based on SME classification and alignment with development objectives such as digital adoption, sustainability, and efficiency improvements

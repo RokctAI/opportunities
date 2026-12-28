@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: EUR 422 million
 - **Focus Area**: General
+- **Countries**: Antarctica, Aruba, Austria, Belgium, Bonaire, Bulgaria, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, French Polynesia, Germany, Greece, Greenland, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, New Caledonia, Norway, Poland, Portugal, Romania, Saint Barthelemy, Saint Pierre And Miquelon, Sint Eustatius And Saba, Sint Maarten Dutch Part, Slovak Republic, Slovenia, Spain, Sweden, Wallis And Futuna
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Antarctica, Latest Grants And Resources In Aruba, Austria, Belgium, Latest Grants And Resources In Bonaire, Bulgaria, Croatia, Latest Grants And Resources In Curacao, Cyprus, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Latest Grants And Resources In French Polynesia, Germany, Greece, Latest Grants And Resources In Greenland, Hungary, Ireland, Italy, Latest Grants And Resources In Latvia, Latest Grants And Resources In Lithuania, Luxembourg, Malta, Netherlands, Latest Grants And Resources In New Caledonia, Norway, Poland, Latest Grants And Resources In Portugal, Romania, Latest Grants And Resources In Saint Barthelemy, Latest Grants And Resources In Saint Pierre And Miquelon, Latest Grants And Resources In Sint Eustatius And Saba, Latest Grants And Resources In Sint Maarten Dutch Part, Slovak Republic, Slovenia, Spain, Sweden, Latest Grants And Resources In Wallis And Futuna. 

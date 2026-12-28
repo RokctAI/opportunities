@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: €60,000
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. Eligible applicants include companies, universities, universities of applied sciences, associations, non-university research institutions, and organizations from all industries

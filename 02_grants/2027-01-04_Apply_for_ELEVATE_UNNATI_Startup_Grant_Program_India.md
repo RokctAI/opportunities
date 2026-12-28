@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-04
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. eligibility and document check, multi-city pitching and a Grand Finale

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-14
 - **Funding Amount**: DKK
 - **Focus Area**: General
+- **Countries**: Aland Islands, Denmark, Faroe Islands, Finland, Greenland, Iceland, Norway, Sweden
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Aland Islands, Denmark, Latest Grants And Resources In Faroe Islands, Finland, Latest Grants And Resources In Greenland, Iceland, Norway, Sweden. 

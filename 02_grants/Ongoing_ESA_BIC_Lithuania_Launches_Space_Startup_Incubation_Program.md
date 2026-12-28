@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Lithuania
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Lithuania. Eligible applicants include space-related start-ups not older than five years or natural persons intending to establish a space-focused start-up in Lithuania

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-11
 - **Funding Amount**: up to €30,000
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. open to applicants with innovative projects in industry or related services, technology-based business ideas requiring a business plan, individuals seeking to start their own business, or companies with new business opportunities

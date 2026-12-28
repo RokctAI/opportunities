@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to $2,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. open to incorporated screen media companies based in the Edmonton region that are directly involved in the creation of film, television, video game, or digital media projects and are in good standing with Edmonton Screen

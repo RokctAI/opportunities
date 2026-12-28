@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-07
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Finland
 
 ## Eligibility
 - Eligible Countries: Finland. Eligibility for the programme includes individuals with a background in creative fields, either through education or professional experience

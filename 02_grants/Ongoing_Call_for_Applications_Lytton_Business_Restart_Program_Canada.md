@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to $1 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligibility is extended to businesses planning to operate in the Village of Lytton or within 15 km of the village, including on reserve locations

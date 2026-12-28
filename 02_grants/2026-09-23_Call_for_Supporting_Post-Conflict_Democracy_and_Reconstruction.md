@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-23
 - **Funding Amount**: €12,000,000
 - **Focus Area**: Governance & Democratic Participation, Peacebuilding & Post-Conflict Recovery
+- **Countries**: Albania, Armenia, Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Curaaao, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, French Polynesia, French Southern Territories, Georgia, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Macedonia, Malta, Moldova Republic Of, Montenegro, Netherlands, New Caledonia, New Zealand, Norway, Poland, Portugal, Romania, Saint Barthalemy, Saint Pierre And Miquelon, Serbia, Sint Maarten Dutch Part, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom, Wallis And Futuna
 
 ## Eligibility
 - The European Commission is inviting grant applications to support interdisciplinary studies aimed at strengthening democratic reconstruction, peacebuilding, and sustainable recovery in post-conflict contexts. The expected results include improved policymaking strategies for sustainable peace and reconstruction, stronger evidence-based decision-making at EU and national levels, enhanced civil society engagement, and better reintegration support systems for conflict-affected populations.

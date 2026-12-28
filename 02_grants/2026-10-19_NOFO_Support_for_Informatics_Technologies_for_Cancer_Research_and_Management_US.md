@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-19
 - **Funding Amount**: $1,800,000,
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include a wide range of institutions, including government bodies, educational institutions, nonprofits, small businesses , and other qualified organizations in the United States

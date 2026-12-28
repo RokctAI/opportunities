@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility Criteria Applications for onboarding datasets onto AIKosh are invited from organizations in India that demonstrate relevant expertise, data capabilities, and domain competence

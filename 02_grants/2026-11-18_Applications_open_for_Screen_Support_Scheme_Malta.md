@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-18
 - **Funding Amount**: up to €20,000
 - **Focus Area**: General
+- **Countries**: Malta
 
 ## Eligibility
 - Eligible Countries: Malta. eligibility before being evaluated by a panel appointed by Arts Council Malta, which may include both local and international professionals from the film sector with relevant experience

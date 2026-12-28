@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-17
 - **Funding Amount**: up to £30,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. 

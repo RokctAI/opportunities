@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $1,290,000,
 - **Focus Area**: General
+- **Countries**: Hong Kong Sar
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Hong Kong Sar. 

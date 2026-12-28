@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-17
 - **Funding Amount**: up to EUR 80,000 total for up to four selected ideas
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Open to students enrolled in accredited Indian colleges or universities at the undergraduate, postgraduate, or PhD level, and to startups legally incorporated in India with valid DPIIT registration or Certificate of Incorporation

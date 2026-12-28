@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-04
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Cyprus
 
 ## Eligibility
 - Eligible Countries: Cyprus. Startups at MVP-with-users or revenue-generating stage; teams of 2+ members (at least one Cyprus resident, all 18+); winners must register a company in Cyprus; previous CyEC prize winners ineligible

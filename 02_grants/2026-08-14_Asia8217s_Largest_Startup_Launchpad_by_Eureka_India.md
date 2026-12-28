@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: up to $500,000
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Anyone with an innovative idea or startup is eligible; teams of 1-7 members, which may include faculty, industrialists, professionals, and experts

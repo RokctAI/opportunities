@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-13
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. 

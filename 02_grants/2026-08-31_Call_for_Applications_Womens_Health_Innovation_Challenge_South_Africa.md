@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: €75,000 per winner (two streams, one winner each)
 - **Focus Area**: General
+- **Countries**: South Africa
 
 ## Eligibility
 - Eligible Countries: South Africa. Registered start-ups/small businesses or research groups in South Africa; innovations in diagnostic screening (Biotechnology stream) or pharmaceutical/drug delivery (Pharmaceutical stream); must own rights to the innovation; not subsidiaries of or tax-liable in Germany/EU.

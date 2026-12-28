@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-17
 - **Funding Amount**: EUR 70 million
 - **Focus Area**: General
+- **Countries**: Poland
 
 ## Eligibility
 - Eligible Countries: Poland. Eligible applicants include research organisations and enterprises established in Poland

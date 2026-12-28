@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-15
 - **Funding Amount**: €1,000 to €5,000 per project (maximum 50% of total project budget)
 - **Focus Area**: international travel costs, national travel costs, transport costs, insurance, taxes and permits, fees, accommodation costs, daily allowances, technical rental costs, exhibition material costs, technical fees, general technical costs, communication costs, publication costs, administration costs, and other specified eligible expenses
+- **Countries**: Germany
 
 ## Eligibility
 - Eligible Countries: Germany.

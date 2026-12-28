@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-11
 - **Funding Amount**: budget of €6,600,000
 - **Focus Area**: General
+- **Countries**: Tunisia
 
 ## Eligibility
 - Eligible Countries: Tunisia. 

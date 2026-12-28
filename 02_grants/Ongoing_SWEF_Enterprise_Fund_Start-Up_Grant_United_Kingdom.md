@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: funding of up to £500
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. 

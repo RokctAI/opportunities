@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-09
 - **Funding Amount**: Up to £15 million total (individual project costs £200,000–£500,000)
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. UK-registered businesses only; lead must be an established commercial entity collaborating with at least one additional grant-claiming UK-registered organisation; all project activities in the UK

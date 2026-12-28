@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to £500
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. Eligibility Criteria (all applicants) You are aged 18 to 30 You currently live in the county of Dorset You are facing financial challenges preventing you from developing your business You are launching or running a new business that has been trading for under two years You are either the majority shareholder of the business or all shareholders must be aged 18 to 30 You have a business bank account or are setting one up (grants are only paid into business bank accounts) For more information, visit Dorset Community Foundation

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: SEK 900,000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Sweden. open to groups of actors working together to prepare system demonstrators

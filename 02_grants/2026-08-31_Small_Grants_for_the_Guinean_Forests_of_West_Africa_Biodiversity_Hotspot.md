@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Up to US$50,000 per project
 - **Focus Area**: General
+- **Countries**: Benin, Cameroon, Cote d'Ivoire, Equatorial Guinea, Ghana, Guinea, Liberia, Nigeria, Sao Tome and Principe, Sierra Leone, Togo
 
 ## Eligibility
 - Eligible Countries: Benin, Cameroon, Cote d'Ivoire, Equatorial Guinea, Ghana, Guinea, Liberia, Nigeria, Sao Tome and Principe, Sierra Leone, Togo. NGOs, community groups, universities, and small private enterprises; individuals must partner with civil society organizations; government entities only with independent legal personality.

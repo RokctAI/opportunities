@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-28
 - **Funding Amount**: up to CAD 300,000,
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include corporations, cooperatives, individuals, partnerships actively engaged in agriculture in the Peace region, including new entrants and young agricultural operators, registered non-profit agricultural organizations, regional industry associations, agencies, boards and councils, and educational institutions conducting research directly related to the Peace region

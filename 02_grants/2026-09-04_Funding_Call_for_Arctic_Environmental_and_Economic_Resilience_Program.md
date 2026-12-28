@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-04
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Belgium, Canada, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Belgium, Canada, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Latest Grants And Resources In Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom. open to companies of all sizes, including start-ups, small and medium-sized enterprises (SMEs), and large companies

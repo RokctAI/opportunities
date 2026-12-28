@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility for the fund requires that more than 50 percent of the equity of the company or enterprise is held by one or more founders from the Scheduled Caste or Scheduled Tribe communities, with effective control of the enterprise vested in SC/ST shareholders

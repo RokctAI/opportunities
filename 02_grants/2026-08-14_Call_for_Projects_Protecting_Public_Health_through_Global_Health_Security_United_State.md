@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: $10.5 million (Year 1); 2-3 awards over five years
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States (project implementation in Kenya). Eligible applicants include government entities, higher education institutions, nonprofit and for-profit organizations, small businesses, tribal organizations, and foreign or non-U.S.-based entities

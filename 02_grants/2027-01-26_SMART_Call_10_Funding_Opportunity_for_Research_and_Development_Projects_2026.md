@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-26
 - **Funding Amount**: Varies by country (e.g., up to €300,000 per project in Lithuania/South Africa, up to €100,000 per participant annually in Latvia, loans up to €3 million in France)
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Canada, Czech Republic, Finland, France, Germany, Hungary, Ireland, Israel, Latvia, Lithuania, Luxembourg, Poland, Portugal, Singapore, Slovak Republic, South Africa, South Korea, Spain, Sweden, Turkey, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Canada, Czech Republic, Finland, France, Germany, Hungary, Ireland, Israel, Latvia, Lithuania, Luxembourg, Poland, Portugal, Singapore, Slovak Republic, South Africa, South Korea, Spain, Sweden, Turkey, United Kingdom. open to applicants from Austria, Belgium (Flanders and Wallonia), Canada, Czech Republic, Finland, France, Germany, Hungary, Ireland, Israel, Latvia, Lithuania, Luxembourg, Poland, Portugal, Singapore, Slovakia, South Africa, South Korea, Spain, Sweden, Türkiye, and the United Kingdom

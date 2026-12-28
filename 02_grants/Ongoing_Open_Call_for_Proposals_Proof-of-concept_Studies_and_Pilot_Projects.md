@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: 600,000 eur
 - **Focus Area**: General
+- **Countries**: Belgium, Canada, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Belgium, Canada, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Latest Grants And Resources In Portugal, Slovenia, Spain, Sweden, Switzerland, United Kingdom. Eligibility for the programme extends to companies and organisations based in participating Member States subscribing to BASS, as well as cooperating or associate Member States that have declared participation

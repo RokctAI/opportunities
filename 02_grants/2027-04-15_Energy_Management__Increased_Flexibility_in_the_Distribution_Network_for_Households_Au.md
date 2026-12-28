@@ -5,6 +5,7 @@
 - **Deadline**: 2027-04-15
 - **Funding Amount**: Up to €4.9 million
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. open to private individuals with a standard household grid connection at network level 7

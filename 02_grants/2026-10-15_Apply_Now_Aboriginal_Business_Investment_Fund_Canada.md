@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-15
 - **Funding Amount**: maximum of $750,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Indigenous communities in Alberta and Indigenous community-owned corporate entities based in Alberta

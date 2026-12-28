@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-08
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Isle Of Man, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Isle Of Man, United Kingdom. Eligibility requires organisations to be UK-based, maintain compliance with tax and regulatory obligations, operate as self-contained entities, employ at least two UK-based staff, and demonstrate strong environmental, social, and governance practices

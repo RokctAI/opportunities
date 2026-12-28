@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: South Korea
 
 ## Eligibility
 - Eligible Countries: South Korea. 

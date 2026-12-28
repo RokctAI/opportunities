@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-31
 - **Funding Amount**: up to $10,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligibility is generally limited to street-facing façades of commercial or mixed-use properties, with additional allowances for certain back-of-house safety improvements and alley-facing activations where approved

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: €150,000 to €2,000,000 (active funding round range; investment not guaranteed)
 - **Focus Area**: General
+- **Countries**: European Union countries
 
 ## Eligibility
 - Eligible Countries: European Union countries. Early-stage startups based in or doing business in the EU with active funding rounds; all sectors eligible, priority to Defence Tech, SportsTech, DeepTech, and Life-Science.

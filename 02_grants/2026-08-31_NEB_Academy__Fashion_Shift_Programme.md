@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: €2,500,000 total EIT funding allocated
 - **Focus Area**: General
+- **Countries**: Legal entities registered in Horizon Europe-eligible countries
 
 ## Eligibility
 - Eligible Countries: Legal entities registered in Horizon Europe-eligible countries. Consortia of 4-6 independent legal entities from at least 2 eligible countries, including an independent fashion SME (3+ years), a research institution, a public authority/innovation cluster, and a fashion value-chain partner.

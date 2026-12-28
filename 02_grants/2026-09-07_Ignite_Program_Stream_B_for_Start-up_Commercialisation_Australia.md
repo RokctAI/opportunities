@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-07
 - **Funding Amount**: Up to $15,000 per grant
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Northern Territory businesses only). Must have a completed Innovation Project Plan (Stream A or equivalent) and validated innovation; projects completed within six months of approval

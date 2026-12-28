@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-26
 - **Funding Amount**: $2,000 to $10,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (City of Onkaparinga). Not-for-profit organisations, incorporated bodies, co-operatives or associations, registered charities, auspiced unincorporated community groups, for-profit businesses delivering non-profit projects, and Aboriginal/Torres Strait Islander corporations

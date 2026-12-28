@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: up to $7,500
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include incorporated community organisations, not-for-profit groups, event committees, or eligible businesses operating within or delivering an event in Hindmarsh Shire

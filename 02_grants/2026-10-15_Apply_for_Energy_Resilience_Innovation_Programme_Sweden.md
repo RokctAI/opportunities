@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-15
 - **Funding Amount**: SEK 15 million
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. open to a wide range of organisations, including businesses, public sector entities, trade associations, academic institutions, research institutes, foundations connected to the relevant fields, and other suitable actors

@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to £2,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. Eligibility Criteria You can apply for a grant from this Fund if you: live in Somerset, North Somerset or BANES are aged 18 to 30 are running a business that has been trading for less than two years have already made sales from your business

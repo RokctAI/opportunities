@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: SEK 25 million total for 2026, distributed among 15-20 research projects (no fixed maximum per project)
 - **Focus Area**: General
+- **Countries**: Open internationally
 
 ## Eligibility
 - Eligible Countries: Open internationally; no geographic restrictions specified.

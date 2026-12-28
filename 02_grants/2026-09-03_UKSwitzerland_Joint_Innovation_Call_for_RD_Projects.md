@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-03
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Switzerland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Switzerland, United Kingdom. 

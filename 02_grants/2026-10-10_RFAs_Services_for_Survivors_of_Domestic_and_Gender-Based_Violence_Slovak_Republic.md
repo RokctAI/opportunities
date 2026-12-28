@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-10
 - **Funding Amount**: EUR 7,651,177,
 - **Focus Area**: General
+- **Countries**: Slovak Republic
 
 ## Eligibility
 - Eligible Countries: Slovak Republic. Eligible applicants include public or private entities, commercial or non-commercial organisations, and non-governmental organisations established as legal persons in Slovakia that meet relevant accreditation requirements under national legislation related to social services, child protection, or victim support

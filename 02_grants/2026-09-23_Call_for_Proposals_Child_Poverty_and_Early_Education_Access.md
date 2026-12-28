@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-23
 - **Funding Amount**: EUR 12 million
 - **Focus Area**: Child Poverty & Social Inclusion
+- **Countries**: Albania, Armenia, Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Curaaao, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, French Polynesia, French Southern Territories, Georgia, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Macedonia, Malta, Moldova Republic Of, Montenegro, Netherlands, New Caledonia, New Zealand, Norway, Poland, Portugal, Romania, Saint Barthalemy, Saint Pierre And Miquelon, Serbia, Sint Maarten Dutch Part, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom, Wallis And Futuna
 
 ## Eligibility
 - The European Commission has launched a Horizon Europe funding opportunity to support research and innovation projects aimed at tackling child poverty and improving disadvantaged children’s access to quality Early Childhood Education and Care (ECEC) across the European Union.
