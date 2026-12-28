@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-30
 - **Funding Amount**: Phase 1: fully-funded preliminary diagnosis valued at €1,200 (excl. taxes); Phase 2: 90% of project costs covered at €130/hour (excl. taxes)
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. 

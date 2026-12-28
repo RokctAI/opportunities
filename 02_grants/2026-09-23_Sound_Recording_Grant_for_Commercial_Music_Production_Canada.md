@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-23
 - **Funding Amount**: up to $10,000 (Single/EP stream) or up to $15,000 (Full Length/LP stream), covering 50% of eligible expenses
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada (Saskatchewan only).

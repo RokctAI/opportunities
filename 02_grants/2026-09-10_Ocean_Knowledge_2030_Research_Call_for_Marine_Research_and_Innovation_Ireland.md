@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-10
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Ireland
 
 ## Eligibility
 - Eligible Countries: Ireland. Eligible applicants include higher education institutions, research institutes, public research bodies, nonprofit organisations, and private companies with relevant scientific and technical expertise

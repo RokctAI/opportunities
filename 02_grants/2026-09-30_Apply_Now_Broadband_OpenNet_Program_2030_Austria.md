@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: EUR 10 million
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. eligibility and funding conditions

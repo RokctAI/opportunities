@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: 19,108,000 UAH (€400,000) total; individual grants 500,000–1,000,000 UAH (€10,000–€20,000)
 - **Focus Area**: General
+- **Countries**: Ukraine
 
 ## Eligibility
 - Eligible Countries: Ukraine. Projects must involve international partnerships between Ukrainian entities and organizations registered in EU countries; eligible sectors include audio art, audiovisual content, visual arts, cultural heritage, literary works, performing arts, and cross-sectoral creative industries

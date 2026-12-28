@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility Criteria Indian Start-ups (registered under Companies Act, 2013), having at least 51% shareholders as Indian Citizens [does not include OCI or PIO] as the mandatory requirement

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: Up to $50,000 per project (capital expenditure capped at $10,000)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Applicants must operate in the City of Sydney local area or demonstrate significant local community benefits; active ABN required for businesses.

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: Up to $50,000 per project for social/community projects; up to $250,000 annually (small-scale food support) or $500,000 annually (large-scale food support)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (City of Sydney local area). Individuals or legal entities with an active ABN; must comply with the City of Sydney ethics framework, have satisfactorily completed any previous City of Sydney grant projects, and be free of debts to the City.

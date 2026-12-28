@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: funding of up to £2,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. eligibility criteria, the application process, and how to maximize the impact of the funding

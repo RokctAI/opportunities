@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-05
 - **Funding Amount**: EUR 41,508,236
 - **Focus Area**: General
+- **Countries**: Slovak Republic
 
 ## Eligibility
 - Eligible Countries: Slovak Republic. any legal entity established in Slovakia, including public , private, commercial, non-commercial, and non-governmental organisations.

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. open to startups operating in specified agricultural and allied sectors that have a registered partnership firm, LLP, or private limited company structure

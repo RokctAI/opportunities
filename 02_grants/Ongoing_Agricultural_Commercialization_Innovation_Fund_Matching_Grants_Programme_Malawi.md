@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to USD 100,000
 - **Focus Area**: General
+- **Countries**: Malawi
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources For Malawi. Eligible applicants include cooperatives, farmer organizations, and women and youth-owned agricultural businesses operating in the targeted commodities and areas defined by the TRADE Programme

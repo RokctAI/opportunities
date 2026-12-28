@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: funding of up to $250,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. 

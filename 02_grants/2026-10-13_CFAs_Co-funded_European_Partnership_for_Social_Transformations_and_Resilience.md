@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-13
 - **Funding Amount**: €60,000,000
 - **Focus Area**: Social Transformations & Resilience, Digital Transformation & EdTech, Child Poverty & Social Inclusion
+- **Countries**: Albania, Armenia, Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, French Polynesia, French Southern Territories, Georgia, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Malta, Moldova, Montenegro, Netherlands, New Caledonia, New Zealand, Norway, Poland, Portugal, Republic Of Macedonia, Romania, Saint Barthelemy, Saint Pierre And Miquelon, Serbia, Sint Maarten Dutch Part, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom, Wallis And Futuna
 
 ## Eligibility
 - The programme also supports the achievement of several United Nations Sustainable Development Goals, including poverty reduction, quality education, gender equality, decent work, reduced inequalities, sustainable cities, climate action, and peace and justice.

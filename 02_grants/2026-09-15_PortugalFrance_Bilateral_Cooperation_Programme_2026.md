@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: €2,500
 - **Focus Area**: General
+- **Countries**: Portugal
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Portugal. eligibility conditions, including designation of a responsible investigator, valid institutional affiliation, and inclusion of required project documentation as per regulations

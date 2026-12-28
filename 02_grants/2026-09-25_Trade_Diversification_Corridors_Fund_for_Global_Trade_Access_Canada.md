@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-25
 - **Funding Amount**: $5 billion
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. 

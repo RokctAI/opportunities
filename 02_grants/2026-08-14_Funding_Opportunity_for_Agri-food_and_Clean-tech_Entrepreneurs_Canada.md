@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: $10,000 per awardee (7 qualified businesses; matching contribution required)
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Companies must be incorporated and based in Canada, operating in York Region, with 1-99 employees, at least one business and one technical co-founder, and a minimum viable product or validation-stage traction

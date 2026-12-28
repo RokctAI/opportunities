@@ -5,6 +5,7 @@
 - **Deadline**: 2027-02-16
 - **Funding Amount**: EUR 20,000,000
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovak Republic, Slovenia, Spain, Sweden, Ukraine
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latest Grants And Resources In Latvia, Latest Grants And Resources In Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Latest Grants And Resources In Portugal, Romania, Slovak Republic, Slovenia, Spain, Sweden, Ukraine. eligibility requirements related to establishment and control

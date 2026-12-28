@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-03
 - **Funding Amount**: £150,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. open to companies registered in the North East MSA area that are operating in, or have a clear desire to operate in, the offshore renewable energy sector

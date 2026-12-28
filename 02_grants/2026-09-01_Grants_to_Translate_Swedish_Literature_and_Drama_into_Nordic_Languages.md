@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: Around 50% of the translation fee; production support capped at SEK 20,000
 - **Focus Area**: General
+- **Countries**: Denmark, Finland, Iceland, Norway, Sweden
 
 ## Eligibility
 - Eligible Countries: Denmark, Finland, Iceland, Norway, Sweden (Nordic countries). Professional publishing houses with established distribution and documented publishing experience; translations from Swedish or Sweden's national minority languages; natural persons (translators, authors) ineligible.

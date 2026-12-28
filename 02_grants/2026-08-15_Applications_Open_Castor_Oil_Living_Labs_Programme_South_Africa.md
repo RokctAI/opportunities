@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-15
 - **Funding Amount**: Up to R4,717,440 per project
 - **Focus Area**: General
+- **Countries**: South Africa
 
 ## Eligibility
 - Eligible Countries: South Africa. Registered legal entities in South Africa complying with statutory requirements, with experience in community-based innovation support and castor oil beneficiation; project located in Frances Baard District Municipality, Northern Cape Province

@@ -5,6 +5,7 @@
 - **Deadline**: 2027-03-05
 - **Funding Amount**: up to $25,000
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. 

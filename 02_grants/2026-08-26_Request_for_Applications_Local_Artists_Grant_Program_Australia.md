@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-26
 - **Funding Amount**: $2,000 to $7,500 per project
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. open to individual artists or sole traders who reside in the City of Onkaparinga, groups of practicing artists with at least one member living in the City of Onkaparinga, Aboriginal corporations and Torres Strait Islander corporations delivering artistic projects within the City of Onkaparinga, and incorporated not-for-profit organisations, co-operatives or associations undertaking artistic projects in the region

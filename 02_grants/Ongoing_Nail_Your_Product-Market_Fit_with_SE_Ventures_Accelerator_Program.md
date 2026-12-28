@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $100
 - **Focus Area**: General
+- **Countries**: Antigua And Barbuda, Bahamas, Barbados, Belize, Canada, Costa Rica, Cuba, Dominica, Dominican Republic, El Salvador, Grenada, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Saint Kitts And Nevis, Saint Lucia, Saint Vincent And The Grenadines, Trinidad And Tobago, United States
 
 ## Eligibility
 - Eligible Countries: Antigua And Barbuda, Bahamas, Barbados, Belize, Canada, Costa Rica, Latest Grants And Resources In Cuba, Dominica, Dominican Republic, El Salvador, Grenada, Guatemala, Haiti, Honduras, Jamaica, Latest Grants And Resources In Mexico, Nicaragua, Panama, Saint Kitts And Nevis, Saint Lucia, Saint Vincent And The Grenadines, Trinidad And Tobago, United States. 

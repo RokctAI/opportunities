@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-06
 - **Funding Amount**: up to £100,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. open to pre-formed partnerships between a UK technology SME and an industry organisation seeking to adopt digital twin technologies

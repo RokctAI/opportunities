@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-09
 - **Funding Amount**: Up to 20 million TL per project (75% funding rate for the first five supported projects, 60% thereafter)
 - **Focus Area**: General
+- **Countries**: Turkey
 
 ## Eligibility
 - Eligible Countries: Turkey. Targets small and medium-sized enterprises (SMEs) pursuing project-based research, technology development, and innovation activities across all sectors and technology fields.

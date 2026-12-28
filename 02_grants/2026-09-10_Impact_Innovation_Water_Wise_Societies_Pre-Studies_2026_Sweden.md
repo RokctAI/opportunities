@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-10
 - **Funding Amount**: Funding of up to SEK 500 000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. Eligible applicants include companies, research institutes, and universities or colleges operating within the water system from source to coast

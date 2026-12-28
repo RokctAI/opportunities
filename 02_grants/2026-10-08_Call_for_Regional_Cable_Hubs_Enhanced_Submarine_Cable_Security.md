@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-08
 - **Funding Amount**: €3,940,000.00
 - **Focus Area**: General
+- **Countries**: Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bulgaria, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, French Polynesia, French Southern Territories, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, New Caledonia, Norway, Poland, Portugal, Romania, Saint Barthelemy, Saint Pierre And Miquelon, Sint Maarten Dutch Part, Slovenia, Spain, Sweden, Wallis And Futuna
 
 ## Eligibility
 - Eligible Countries: Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bulgaria, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, French Polynesia, French Southern Territories, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, New Caledonia, Norway, Poland, Portugal, Romania, Saint Barthelemy, Saint Pierre And Miquelon, Sint Maarten Dutch Part, Slovenia, Spain, Sweden, Wallis And Futuna.

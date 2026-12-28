@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to AUD 5,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. open to business owners or tenants located within the eligible area of the Salisbury City Centre

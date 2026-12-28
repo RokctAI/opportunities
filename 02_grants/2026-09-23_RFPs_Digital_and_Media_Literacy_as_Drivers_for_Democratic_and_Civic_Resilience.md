@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-23
 - **Funding Amount**: €12,000,000
 - **Focus Area**: Digital Transformation & EdTech, Media & Digital Literacy, Child Poverty & Social Inclusion
+- **Countries**: Albania, Armenia, Aruba, Austria, Belgium, Bonaire Sint Eustatius And Saba, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Curacao, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, French Polynesia, French Southern Territories, Georgia, Germany, Greece, Greenland, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Malta, Moldova, Montenegro, Netherlands, New Caledonia, New Zealand, Norway, Poland, Portugal, Republic Of Macedonia, Romania, Saint Barthelemy, Saint Pierre And Miquelon, Serbia, Sint Maarten Dutch Part, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom, Wallis And Futuna
 
 ## Eligibility
 - The European Commission is inviting proposals for research and innovation actions that strengthen democratic resilience through media and digital literacy, helping citizens critically engage with information and counter disinformation in the digital age.

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: up to £2.5 million. M
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. Eligible applicants include charities, Charitable Incorporated Organisations (CIOs), Community Interest Companies (CICs), Companies Limited by Guarantee, Community Benefit Societies, co-operatives, and other Voluntary, Community and Social Enterprise (VCSE) organisations with experience or the capacity to deliver community-based, politically neutral projects in England

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-10
 - **Funding Amount**: €1 million
 - **Focus Area**: General
+- **Countries**: Ireland
 
 ## Eligibility
 - Eligible Countries: Ireland. open to eligible small and medium-sized enterprises headquartered on the island of Ireland that are legal entities with appropriate scientific and technical capabilities and research expertise

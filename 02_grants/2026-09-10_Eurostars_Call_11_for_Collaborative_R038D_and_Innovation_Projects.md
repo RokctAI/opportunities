@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-10
 - **Funding Amount**: up to €200,000
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Singapore, Slovak Republic, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Turkey, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Latest Grants And Resources In Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Latest Grants And Resources In Latvia, Latest Grants And Resources In Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Latest Grants And Resources In Portugal, Romania, Singapore, Slovak Republic, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Turkey, United Kingdom. eligibility criteria, including having a consortium led by an innovative SME from a Eurostars country, involving at least two independent entities from at least two Eurostars countries, and including at least one organisation from an EU or Horizon Europe Associated Country

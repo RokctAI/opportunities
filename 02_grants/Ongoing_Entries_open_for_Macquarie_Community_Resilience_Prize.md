@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $1,000,000,
 - **Focus Area**: General
+- **Countries**: Business Industry, Climate Change, Community Development, Infrastructure, Technology, Water
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources For Business Industry, Latest Grants And Resources For Climate Change, Latest Grants And Resources For Community Development, Latest Grants And Resources For Infrastructure, Latest Grants And Resources For Technology, Latest Grants And Resources For Water. 

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Up to €600,000 per project (total estimated allocation €3,500,000)
 - **Focus Area**: General
+- **Countries**: EU Member States and Horizon Europe Associated Countries
 
 ## Eligibility
 - Eligible Countries: EU Member States and Horizon Europe Associated Countries. Consortia of 3-8 independent participants from at least 2 eligible countries, including an education provider, a public authority/public-sector organization, and a private organization from the lived environment ecosystem.

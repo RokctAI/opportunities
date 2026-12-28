@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: $2,000,000 (award ceiling $2,000,000)
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Nonprofits with or without 501(c)(3) status (excluding institutions of higher education) and small businesses; limited to applicants with a direct invitation from the COPS Office.

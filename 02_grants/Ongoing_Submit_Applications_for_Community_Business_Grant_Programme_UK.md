@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to £7,500
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. Eligibility Criteria The scheme is open to community businesses based in the Uttlesford district

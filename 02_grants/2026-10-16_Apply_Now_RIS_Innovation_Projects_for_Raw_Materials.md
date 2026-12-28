@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-16
 - **Funding Amount**: €800,000 to €1 million per project, covering up to 70% of project costs
 - **Focus Area**: General
+- **Countries**: Albania, Bosnia And Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Estonia, France, French Guiana, Greece, Hungary, Israel, Italy, Latvia, Lithuania, Malta, Martinique, Montenegro, Poland, Portugal, Republic Of Macedonia, Reunion, Romania, Serbia, Slovak Republic, Slovenia, Spain, Turkey, Ukraine
 
 ## Eligibility
 - Eligible Countries: Albania, Bosnia And Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Estonia, France, French Guiana, Greece, Hungary, Israel, Italy, Latvia, Lithuania, Malta, Martinique, Montenegro, Poland, Portugal, Republic Of Macedonia, Reunion, Romania, Serbia, Slovak Republic, Slovenia, Spain, Turkey, Ukraine.

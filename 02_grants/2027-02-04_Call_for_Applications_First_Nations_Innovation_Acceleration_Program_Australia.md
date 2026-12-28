@@ -5,6 +5,7 @@
 - **Deadline**: 2027-02-04
 - **Funding Amount**: Up to $100,000 AUD
 - **Focus Area**: Indigenous Entrepreneurship, Business Growth, Technology & Innovation
+- **Countries**: Australia
 
 ## Eligibility
 - Aboriginal and Torres Strait Islander businesses and enterprises operating in Queensland, Australia. Applicants must be majority First Nations-owned commercial businesses.

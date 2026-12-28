@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: USD 50,000 to USD 200,000
 - **Focus Area**: General
+- **Countries**: Burundi, Comoros, DR Congo, Ethiopia, Kenya, Lesotho, Madagascar, Malawi, Mozambique, Rwanda, Sao Tome and Principe, Somalia, South Sudan, Tanzania, Uganda, Zambia
 
 ## Eligibility
 - Eligible Countries: Burundi, Comoros, DR Congo, Ethiopia, Kenya, Lesotho, Madagascar, Malawi, Mozambique, Rwanda, Sao Tome and Principe, Somalia, South Sudan, Tanzania, Uganda, Zambia. Private-sector companies operating 3+ years with paying customers, experienced management, active investor/lender engagement, and minimum 20% co-financing.

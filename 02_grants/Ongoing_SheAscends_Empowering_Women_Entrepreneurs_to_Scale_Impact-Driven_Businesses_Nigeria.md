@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Nigeria
 
 ## Eligibility
 - Eligible Countries: Nigeria. open to early and mid-growth stage businesses with proven revenue, specifically those generating a minimum of ₦6,000,000 annually

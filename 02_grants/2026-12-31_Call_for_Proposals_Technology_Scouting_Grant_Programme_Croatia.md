@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: €2,000,000
 - **Focus Area**: General
+- **Countries**: Croatia
 
 ## Eligibility
 - Eligible Countries: Croatia. 

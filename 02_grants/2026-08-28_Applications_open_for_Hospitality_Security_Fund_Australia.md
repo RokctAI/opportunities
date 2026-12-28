@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-28
 - **Funding Amount**: Security Uplift Grant $5,000 (with $5,000 co-contribution); Direct Impact Grant $5,000-$25,000 (no co-contribution)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Victoria: City of Melbourne, Port Phillip, Stonnington, or Yarra). Licensed hospitality businesses with fewer than 50 employees, active ABN, GST registration, eligible liquor licence, and WorkSafe Victoria registration; venues operating regularly past 6:00 PM

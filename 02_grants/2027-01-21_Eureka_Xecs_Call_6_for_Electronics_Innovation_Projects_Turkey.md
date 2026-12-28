@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-21
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Turkey
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Turkey. open to SMEs , large companies, Research & Technology Organisations (RTOs), and universities

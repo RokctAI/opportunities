@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-15
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Philippines
 
 ## Eligibility
 - Eligible Countries: Philippines. Open to Philippines-based businesses; 8-12 companies will be selected, prioritizing organizations addressing equal access to skills, training, and employment for diverse groups (GEDSI initiatives). Note: cohort-based support programme, not direct financial grants

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-24
 - **Funding Amount**: $500,000 (single award via cooperative agreement)
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Nonprofits, government entities, educational institutions, Native American tribal organizations and governments, public housing authorities, for-profit organizations, and small businesses meeting specified requirements

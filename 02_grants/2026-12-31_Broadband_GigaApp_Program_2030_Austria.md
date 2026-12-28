@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Up to 80% of eligible costs (varies by research category, organizational type, and entity size)
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. eligible applicants include non-profit associations, individual researchers, universities of applied sciences, research institutions, local authorities, large companies (LCCs), small and medium-sized enterprises (SMEs), competence centers, startups, universities, and investors

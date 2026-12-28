@@ -5,6 +5,7 @@
 - **Deadline**: 2029-05-31
 - **Funding Amount**: EUR 18,550,000
 - **Focus Area**: General
+- **Countries**: Latvia
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Latvia. 

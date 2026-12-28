@@ -5,6 +5,7 @@
 - **Deadline**: 2027-04-15
 - **Funding Amount**: Up to €4.9 million
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. Eligible applicants include the specified natural and legal persons, including businesses, municipalities, and associations, that intend to install an automated, communication-enabled energy management system for controlling producers, consumers, or storage units from at least two eligible categories

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-30
 - **Funding Amount**: funding of up to €1,000
 - **Focus Area**: General
+- **Countries**: Malta
 
 ## Eligibility
 - Eligible Countries: Malta. open to sole applicants that are Maltese registered legal entities from the public, private, and academic sectors

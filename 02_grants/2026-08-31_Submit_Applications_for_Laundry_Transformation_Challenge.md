@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Up to USD 450,000 per pilot project (10% co-financing requirement)
 - **Focus Area**: General
+- **Countries**: Asia and the Pacific
 
 ## Eligibility
 - Eligible Countries: Asia and the Pacific (ADB member countries). Solutions addressing laundry innovation — washing, drying, sustainable detergents, water recycling, filtration, or shared laundry services for low-income communities; priority on reducing women's unpaid domestic labor and minimizing water use/pollution.

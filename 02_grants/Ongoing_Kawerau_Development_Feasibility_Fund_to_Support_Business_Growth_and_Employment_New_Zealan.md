@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: up to $1,500
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. 

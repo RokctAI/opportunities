@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-08
 - **Funding Amount**: AUD 10,000 to AUD 30,000 (matched funding, exclusive of GST)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (Australian Capital Territory or surrounding region).

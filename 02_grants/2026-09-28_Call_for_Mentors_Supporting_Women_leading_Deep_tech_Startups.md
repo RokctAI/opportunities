@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-28
 - **Funding Amount**: Not applicable (mentor recruitment call; the associated Women TechEU programme awards €75,000 grants to selected women-led startups)
 - **Focus Area**: General
+- **Countries**: Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia And Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Holy See, Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, Norway, Poland, Portugal, Republic Of Macedonia, Romania, San Marino, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia And Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Holy See (Vatican City State), Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, Norway, Poland, Portugal, Republic Of Macedonia, Romania, San Marino, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom.

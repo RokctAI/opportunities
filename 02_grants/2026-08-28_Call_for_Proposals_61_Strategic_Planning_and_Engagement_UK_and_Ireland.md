@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-28
 - **Funding Amount**: €1.144 billion
 - **Focus Area**: General
+- **Countries**: Ireland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Ireland, Latest Grants And Resources In United Kingdom. Eligible applicants include national, regional , and local authorities; development agencies; chambers of commerce; universities and research institutions; NGOs; sectoral agencies; voluntary organisations; public-like organisations; and private sector organisations including micro, small, and medium-sized enterprises and large companies

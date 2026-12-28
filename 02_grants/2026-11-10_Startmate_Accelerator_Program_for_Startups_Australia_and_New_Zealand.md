@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-10
 - **Funding Amount**: $120,000
 - **Focus Area**: General
+- **Countries**: Australia, New Zealand
 
 ## Eligibility
 - Eligible Countries: Australia, New Zealand. 

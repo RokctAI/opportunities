@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: 75% funding up to €75,000 per selected study (zero-equity)
 - **Focus Area**: Unspecified
+- **Countries**: Belgium, Canada, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Poland, Portugal, Romania, Slovenia, Spain, Sweden, Switzerland, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Belgium, Canada, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Poland, Portugal, Romania, Slovenia, Spain, Sweden, Switzerland, United Kingdom. Companies developing space-enabled services/products addressing university challenges via satellite data or space technology.

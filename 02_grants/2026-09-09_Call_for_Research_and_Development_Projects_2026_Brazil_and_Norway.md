@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-09
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Norway, Brazil
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Norway, Brazil. 

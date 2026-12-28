@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-06
 - **Funding Amount**: €260,000,000
 - **Focus Area**: General
+- **Countries**: Bulgaria, Croatia, Cyprus, Czech Republic, Estonia, Greece, Hungary, Latvia, Lithuania, Malta, Poland, Portugal, Romania, Slovak Republic, Slovenia
 
 ## Eligibility
 - Eligible Countries: Bulgaria, Croatia, Cyprus, Czech Republic, Latest Grants And Resources In Estonia, Greece, Hungary, Latest Grants And Resources In Latvia, Latest Grants And Resources In Lithuania, Malta, Poland, Latest Grants And Resources In Portugal, Romania, Slovak Republic, Slovenia. 

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-20
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Ukraine
 
 ## Eligibility
 - Eligible Countries: Ukraine. Eligible applicants include Swiss companies registered in Switzerland before or by 01

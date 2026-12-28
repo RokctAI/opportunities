@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-31
 - **Funding Amount**: $2,000
 - **Focus Area**: General
+- **Countries**: Canada, Denmark, Finland, Iceland, Norway, Russia, Sweden, United States
 
 ## Eligibility
 - Eligible Countries: Canada, Denmark, Finland, Iceland, Norway, Russia, Sweden, United States. open to any individual working on solutions that directly benefit Arctic communities or the Arctic environment

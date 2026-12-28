@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $10,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. eligibility and reporting requirements

@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $3 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include for-profit forest sector businesses registered to conduct business in Ontario

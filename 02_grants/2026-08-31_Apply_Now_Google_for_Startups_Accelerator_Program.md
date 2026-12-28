@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Equity-free support (mentoring, Google product credits, technical bootcamps); no cash amount specified
 - **Focus Area**: General
+- **Countries**: Middle East, North Africa, and Turkey
 
 ## Eligibility
 - Eligible Countries: Middle East, North Africa, and Turkey. Seed to Series A startups with traction, using technology (ML/AI, cloud) to solve scalable market needs; CTO/technical team commitment required.

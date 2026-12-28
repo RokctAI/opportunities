@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-11
 - **Funding Amount**: €1,000,000
 - **Focus Area**: General
+- **Countries**: Cyprus
 
 ## Eligibility
 - Eligible Countries: Cyprus. 

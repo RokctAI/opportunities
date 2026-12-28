@@ -5,6 +5,7 @@
 - **Deadline**: 2027-09-30
 - **Funding Amount**: up to $350,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. 

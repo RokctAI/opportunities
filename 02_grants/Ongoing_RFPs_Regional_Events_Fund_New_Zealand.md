@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Unspecified (separate application tracks for requests above and below $100,000)
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. 

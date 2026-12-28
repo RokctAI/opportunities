@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-24
 - **Funding Amount**: up to $11,960 plus GST (up to 400 hours of full-time work)
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. Businesses incorporated and registered in NZ (or registered limited partnership or Maori incorporation/trust), with at least one R&D FTE, an active R&D programme, and 6-12 months operating funds

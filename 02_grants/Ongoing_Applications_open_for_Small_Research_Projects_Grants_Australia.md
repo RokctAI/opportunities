@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Eligible applicants include not-for-profit organisations within Australia whose purpose or mandate allows them to advocate for household and small business energy consumers, including social enterprises registered as not-for-profit organisations, as well as bona fide research organisations with a public purpose

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. UK-registered businesses (12+ months) with UK-based founders, digital technology/innovation in the value proposition, and an MVP; open to exploring multiple funding routes (grants, crowdfunding, equity, debt, alternative finance) and committed to attending all programme sessions.

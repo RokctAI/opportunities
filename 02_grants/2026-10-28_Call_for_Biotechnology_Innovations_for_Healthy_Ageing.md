@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-28
 - **Funding Amount**: €96,000,000
 - **Focus Area**: General
+- **Countries**: Albania, Armenia, Austria, Belgium, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Malta, Moldova, Montenegro, Netherlands, New Zealand, Norway, Poland, Portugal, Republic Of Macedonia, Romania, Serbia, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom
 
 ## Eligibility
 - Eligible Countries: Albania, Armenia, Austria, Belgium, Bosnia And Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Kosovo, Latvia, Lithuania, Luxembourg, Malta, Moldova, Montenegro, Netherlands, New Zealand, Norway, Poland, Portugal, Republic Of Macedonia, Romania, Serbia, Slovak Republic, Slovenia, South Korea, Spain, Sweden, Switzerland, Tunisia, Turkey, Ukraine, United Kingdom. Any legal entity, regardless of its place of establishment, including entities from non-associated third countries or international organisations, may participate if the conditions under the Horizon Europe Regulation and specific call requirements are met.

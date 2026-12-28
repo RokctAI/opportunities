@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-04
 - **Funding Amount**: £100,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. open to UK-registered businesses of any size, charities, not-for-profit organisations, public sector organisations, agri-tech centres, eligible research organisations, and Catapult centres

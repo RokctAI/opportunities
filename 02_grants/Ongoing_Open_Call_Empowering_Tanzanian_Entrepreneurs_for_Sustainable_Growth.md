@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Tanzania
 
 ## Eligibility
 - Eligible Countries: Tanzania. 

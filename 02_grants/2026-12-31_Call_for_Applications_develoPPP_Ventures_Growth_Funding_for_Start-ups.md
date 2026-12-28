@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: funding of €100,000
 - **Focus Area**: General
+- **Countries**: Egypt, Kenya, Nigeria, Rwanda, South Africa, Tanzania
 
 ## Eligibility
 - Eligible Countries: Egypt, Kenya, Nigeria, Rwanda, South Africa, Tanzania. 

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to CHF 10,000
 - **Focus Area**: General
+- **Countries**: Switzerland
 
 ## Eligibility
 - Eligible Countries: Switzerland. 

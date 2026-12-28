@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-18
 - **Funding Amount**: Up to €50,000 per SME
 - **Focus Area**: General
+- **Countries**: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovak Republic, Slovenia, Spain, Sweden
 
 ## Eligibility
 - Eligible Countries: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovak Republic, Slovenia, Spain, Sweden (Single Market Programme participating countries). SMEs in the textile value chain or complementary sectors meeting the EU SME definition (2003/361/EC); TRL 5 or higher; at least one English-speaking staff member involved in the project

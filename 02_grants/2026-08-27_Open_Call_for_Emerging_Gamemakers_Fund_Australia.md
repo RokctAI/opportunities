@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-27
 - **Funding Amount**: up to $30,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. Australian citizens, permanent residents, or Australian-incorporated companies with central management in Australia; must hold an ABN and control project rights

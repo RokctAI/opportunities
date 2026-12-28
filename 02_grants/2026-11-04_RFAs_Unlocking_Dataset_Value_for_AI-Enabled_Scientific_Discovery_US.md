@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-04
 - **Funding Amount**: $100,000,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include U.S.-based for-profit organizations (including small businesses), non-profit non-academic organizations (e.g., independent museums, observatories, research laboratories, professional societies), federal agencies, FFRDCs, state/local governments, accredited U.S. higher education institutions, and federally recognized Tribal Nations.

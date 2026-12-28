@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-25
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. open to organisations from the public , private, and third sectors that are responsible for developing heating and cooling networks in England and Wales

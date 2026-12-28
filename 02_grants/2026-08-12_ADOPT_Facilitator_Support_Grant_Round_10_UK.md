@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-12
 - **Funding Amount**: £2,500
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom (England-based businesses only). Open to established commercial farming, growing, or forestry entities of any size with a UK bank account; Community Interest Companies, charities, and non-commercial organizations are ineligible

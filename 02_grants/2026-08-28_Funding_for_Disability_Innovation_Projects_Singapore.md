@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-28
 - **Funding Amount**: $80,000
 - **Focus Area**: General
+- **Countries**: Singapore
 
 ## Eligibility
 - Eligible Countries: Singapore. open to registered Social Service Agencies, Social Enterprises registered under the Singapore Centre for Social Enterprise (raiSE), Institutes of Higher Learning , Research Institutes, Non-Private Hospitals, and Commercial Entities

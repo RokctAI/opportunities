@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Value-in-kind (reduced hire rates for street banner poles)
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. eligibility requirements of the relevant grant program, comply with the City of Sydney’s ethics framework, have an active Australian Business Number (ABN) if applying as a business, have satisfactorily completed any previous City of Sydney grant projects, and be free of any debts owed to the City of Sydney

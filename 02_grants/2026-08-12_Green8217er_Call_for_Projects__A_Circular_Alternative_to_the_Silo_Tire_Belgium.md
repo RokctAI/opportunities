@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-12
 - **Funding Amount**: €75,000 to €125,000
 - **Focus Area**: General
+- **Countries**: Belgium
 
 ## Eligibility
 - Eligible Countries: Belgium. open to companies, knowledge institutions, and mixed consortia in Belgium

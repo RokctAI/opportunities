@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to Rs. 20 lakhs (grant for validation/development); up to Rs. 50 lakhs (debt/convertible instruments for scaling)
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. 

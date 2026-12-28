@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-21
 - **Funding Amount**: RM30,000 to RM100,000 per application
 - **Focus Area**: General
+- **Countries**: Malaysia
 
 ## Eligibility
 - Eligible Countries: Malaysia. Eligible applicants include individuals applying on behalf of themselves, unregistered collectives such as arts and cultural groups, literary circles, and creative collaborations, non-profit organisations registered with the Registrar of Societies, and private sector applicants such as registered businesses, social enterprises, and professional firms

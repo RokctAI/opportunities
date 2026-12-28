@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-16
 - **Funding Amount**: €7,000,000 total (LIFE Project Grants programme)
 - **Focus Area**: General
+- **Countries**: EU Member States, eligible EEA countries, or countries associated with the LIFE Programme
 
 ## Eligibility
 - Eligible Countries: EU Member States, eligible EEA countries, or countries associated with the LIFE Programme. Legal entities (public or private bodies) and international organisations; coordinator must be established in an eligible country; natural persons generally ineligible except self-employed sole traders

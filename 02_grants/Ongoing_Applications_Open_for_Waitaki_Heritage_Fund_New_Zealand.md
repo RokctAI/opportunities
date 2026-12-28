@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-28
 - **Funding Amount**: up to 60% of eligible costs for projects under $15,000; up to 50% for projects of $15,000 or more
 - **Focus Area**: General
+- **Countries**: New Zealand
 
 ## Eligibility
 - Eligible Countries: New Zealand. 

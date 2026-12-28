@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-09
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Israel
 
 ## Eligibility
 - Eligible Countries: Israel. eligibility conditions defined under the relevant incentive programs and demonstrate formal collaboration with U

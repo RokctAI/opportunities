@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: , Eur
 - **Focus Area**: General
+- **Countries**: Bahrain, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Palestinian Territories, Qatar, Saudi Arabia, Syria
 
 ## Eligibility
 - Eligible Countries: Bahrain, Iran, Iraq, Israel, Jordan, Latest Grants And Resources In Kuwait, Lebanon, Oman, Latest Grants And Resources In Palestinian Territories, Qatar, Saudi Arabia, Syria. open to startups ranging from early-stage ventures to Series A companies that have demonstrated a clear problem-solution fit

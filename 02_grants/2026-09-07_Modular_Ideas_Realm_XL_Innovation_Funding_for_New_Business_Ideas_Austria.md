@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-07
 - **Funding Amount**: Up to €75,000 per project (max 50% of eligible costs; max eligible project costs €150,000)
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. Micro, small and medium-sized enterprises, production and craft businesses, and business-related service providers; applications in German before project start; max project duration 12 months

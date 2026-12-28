@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-04
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. UK-based innovation-led clean energy companies with fewer than 250 employees, validated products or technologies, and willingness to participate in New York-based activities

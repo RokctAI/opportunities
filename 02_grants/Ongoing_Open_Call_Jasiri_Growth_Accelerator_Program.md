@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $75,000,
 - **Focus Area**: General
+- **Countries**: Kenya, Rwanda
 
 ## Eligibility
 - Eligible Countries: Kenya, Rwanda. Eligibility Criteria The Jasiri Growth Accelerator supports existing businesses with high growth potential to achieve key growth milestones and get ready for investment

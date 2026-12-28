@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: funding of €45,000
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. Eligible applicants include municipalities for locations of public educational institutions and public facilities under their own operation or ownership, SMEs , sole proprietorships, public institutions, agricultural and forestry businesses, and fisheries and aquaculture businesses

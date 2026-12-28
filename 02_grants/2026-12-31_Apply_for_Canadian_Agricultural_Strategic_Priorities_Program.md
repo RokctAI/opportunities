@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: CAD 1 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. Eligible applicants include Canadian agriculture and agri-food sector-based organizations representing or partnering with the relevant sector, not-for-profit organizations such as national or regional associations, cooperatives and marketing boards, eligible for-profit organizations undertaking projects that benefit the wider sector, Indigenous groups including First Nation, Inuit and Métis organizations, and provincial or territorial governments

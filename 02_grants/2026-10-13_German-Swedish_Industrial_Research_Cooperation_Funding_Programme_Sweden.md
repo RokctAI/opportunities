@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-13
 - **Funding Amount**: SEK 3 million
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. Eligible applicants include small and medium-sized enterprises with up to 499 employees

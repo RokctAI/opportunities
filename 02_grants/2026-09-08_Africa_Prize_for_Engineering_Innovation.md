@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-08
 - **Funding Amount**: £85,000 total prize pool (winner £50,000; three runners-up £10,000 each; audience vote winner £5,000)
 - **Focus Area**: General
+- **Countries**: Sub-Saharan Africa
 
 ## Eligibility
 - Eligible Countries: Sub-Saharan Africa (Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde, Central African Republic, Chad, Comoros, Congo Brazzaville, Congo DR, Cote d'Ivoire, Djibouti, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mozambique, Namibia, Niger, Nigeria, Reunion, Rwanda, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, Sudan, Tanzania, Togo, Uganda, Western Sahara, Zambia, Zimbabwe). Citizens of sub-Saharan African countries ordinarily based in the region, over 18, with high English proficiency; previous Africa Prize alumni ineligible

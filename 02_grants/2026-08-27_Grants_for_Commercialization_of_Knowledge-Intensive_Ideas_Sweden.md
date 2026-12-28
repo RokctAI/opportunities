@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-27
 - **Funding Amount**: funding of up to SEK 500,000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. Eligible applicants include innovation hubs, research institutes, regional innovation platforms, research and innovation infrastructures, test and demonstration environments, science parks, clusters, and other intermediary actors within the ecosystem

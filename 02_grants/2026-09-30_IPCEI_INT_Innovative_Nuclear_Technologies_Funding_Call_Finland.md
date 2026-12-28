@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-30
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Finland
 
 ## Eligibility
 - Eligible Countries: Finland.

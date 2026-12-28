@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: USD 11,250 maximum (including all applicable taxes and costs)
 - **Focus Area**: General
+- **Countries**: Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Serbia
 
 ## Eligibility
 - Eligible Countries: Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Serbia. Eligible applicants include legally registered communication agencies, public relations agencies, marketing agencies, creative agencies, digital communication agencies, media agencies, or consortia with experience in designing and implementing integrated communication campaigns

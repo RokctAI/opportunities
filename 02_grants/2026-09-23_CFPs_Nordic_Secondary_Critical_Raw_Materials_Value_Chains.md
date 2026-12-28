@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-23
 - **Funding Amount**: Funding of NOK 10 million
 - **Focus Area**: General
+- **Countries**: Denmark, Finland, Iceland, Norway, Sweden
 
 ## Eligibility
 - Eligible Countries: Denmark, Finland, Iceland, Norway, Sweden. 

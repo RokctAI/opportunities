@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Austria, Finland, Netherlands, Sweden, Taiwan
 
 ## Eligibility
 - Eligible Countries: Austria, Finland, Netherlands, Sweden, Taiwan. eligibility and compliance with national regulations

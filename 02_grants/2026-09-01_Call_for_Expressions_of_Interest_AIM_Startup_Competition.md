@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-01
 - **Funding Amount**: Unspecified (winner receives an award at the AIM Investment Conference; note: EUR 5 million is the cap on prior capital raised, not a grant amount)
 - **Focus Area**: General
+- **Countries**: Worldwide
 
 ## Eligibility
 - Eligible Countries: Worldwide. Early- and growth-stage startups (generally under five years old, raised less than EUR 5 million, founder-led) in agribusiness, energy, ICT, transport, and logistics; adjacent sectors encouraged. Seed Track (pre-funding) and Growth Track (EUR 500,000-5 million raised).

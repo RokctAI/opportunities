@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-19
 - **Funding Amount**: equity-based investment of up to $100,000 (up to $250,000 for exceptional performers with matching investor funds)
 - **Focus Area**: General
+- **Countries**: Nigeria
 
 ## Eligibility
 - Eligible Countries: Nigeria. Founders of digital or tech-enabled startups, post-MVP stage with market validation and traction

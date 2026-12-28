@@ -5,6 +5,7 @@
 - **Deadline**: 2026-11-09
 - **Funding Amount**: up to €5,000,
 - **Focus Area**: General
+- **Countries**: Germany
 
 ## Eligibility
 - Eligible Countries: Germany. 

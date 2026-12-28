@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-09
 - **Funding Amount**: funding of USD 1,000,000
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include public and state-controlled institutions of higher education, private institutions of higher education, state and local governments, county governments, city or township governments, special district governments, public housing authorities, Native American tribal governments and organizations, nonprofit organizations with or without 501(c)(3) status, independent school districts, small businesses , and for-profit organizations other than small businesses

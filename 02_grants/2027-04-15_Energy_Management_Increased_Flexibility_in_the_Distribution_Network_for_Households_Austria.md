@@ -5,6 +5,7 @@
 - **Deadline**: 2027-04-15
 - **Funding Amount**: Up to €4,900,000 total (€2.45M for private households & small scale distribution)
 - **Focus Area**: Energy Management, Smart Grids, Renewable Energy, Flexibility
+- **Countries**: Austria
 
 ## Eligibility
 - Private households, small enterprises, and property management companies in Austria.

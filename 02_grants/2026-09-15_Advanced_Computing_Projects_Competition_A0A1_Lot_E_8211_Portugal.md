@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-15
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Portugal
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Portugal. Eligible applicants include research and development institutions, collaborative laboratories, technological interface centers, science and technology infrastructures, networks and consortia, private non-profit R&D organisations, digital innovation hubs, other public and private non-profit institutions involved in research and innovation, companies engaged in advanced computing projects, and individuals active in Portugal working on research, development, or innovation activities

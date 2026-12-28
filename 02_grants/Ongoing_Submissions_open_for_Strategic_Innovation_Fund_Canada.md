@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: $20 million
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. open to incorporated businesses in Canada, while Streams 4 and 5 focus on consortiums, partnerships, and nationwide innovation networks led by Canadian businesses or non-profits

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-25
 - **Funding Amount**: funding of up to £5,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. open to constituted community groups, youth groups, sports clubs, registered charities, social enterprises such as Community Interest Companies, school fundraising groups, and church or faith groups, subject to any applicable restrictions

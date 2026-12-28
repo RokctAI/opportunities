@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-03
 - **Funding Amount**: EUR 100,000 - EUR 1,000,000
 - **Focus Area**: Clean Energy, Renewable Technology, Industrial Energy Transition
+- **Countries**: Nigeria
 
 ## Eligibility
 - Legally registered private sector commercial and industrial enterprises operating in Nigeria that are adopting or supplying renewable energy solutions.

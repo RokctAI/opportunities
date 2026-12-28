@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-21
 - **Funding Amount**: $10,696,000 total (4 awards expected, $1,500,000 to $2,674,000 each)
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include city, county, and state governments; federally recognized Native American tribal governments; Native American tribal organizations; public and private institutions of higher education; nonprofit organizations with 501(c)(3) status; for-profit organizations other than small businesses ; and other eligible organizations

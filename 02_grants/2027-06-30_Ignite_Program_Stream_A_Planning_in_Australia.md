@@ -5,6 +5,7 @@
 - **Deadline**: 2027-06-30
 - **Funding Amount**: Up to 5,000 matching grant
 - **Focus Area**: Business Innovation, Planning, Product Development, Mentoring
+- **Countries**: Australia
 
 ## Eligibility
 - Small to medium enterprises (SMEs) and registered businesses operating in Northern Territory, Australia.

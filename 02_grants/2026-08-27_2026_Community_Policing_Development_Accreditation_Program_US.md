@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-27
 - **Funding Amount**: $2,500,000 total (award ceiling $350,000)
 - **Focus Area**: General
+- **Countries**: United States
 
 ## Eligibility
 - Eligible Countries: United States. Eligible applicants include state governments, small businesses , county governments, for-profit organisations other than small businesses, Native American tribal organisations, private institutions of higher education, nonprofit organisations, Native American tribal governments, special district governments, public and state-controlled institutions of higher education, and city or township governments

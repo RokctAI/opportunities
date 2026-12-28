@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-22
 - **Funding Amount**: up to $10,000
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia. 

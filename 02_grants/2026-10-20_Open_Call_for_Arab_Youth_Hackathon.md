@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-20
 - **Funding Amount**: prizes of $30,000 (first), $20,000 (second), $10,000 (third), plus one month of online incubation support from Plug and Play
 - **Focus Area**: General
+- **Countries**: Egypt, Jordan, Lebanon, Saudi Arabia, United Arab Emirates
 
 ## Eligibility
 - Eligible Countries: Egypt, Jordan, Lebanon, Saudi Arabia, United Arab Emirates (deadlines vary by country; October 20, 2026 is the Saudi Arabia deadline).

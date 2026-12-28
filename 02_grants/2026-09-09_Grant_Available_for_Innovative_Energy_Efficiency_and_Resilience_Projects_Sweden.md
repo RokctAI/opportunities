@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-09
 - **Funding Amount**: SEK 30 million
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Sweden. Eligible applicants include companies such as design agencies, public sector organizations, university and college departments in design, social sciences, humanities, engineering, and natural sciences, institutes related to the field, civil society organizations, associations, and other actors working with energy issues aimed at households and different user groups

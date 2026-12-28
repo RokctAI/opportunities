@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility Criteria Start-ups applying for support under the NISE RE Start-up Incubation Program must meet the following eligibility conditions: The applicant must be a start-up recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) at the time of application

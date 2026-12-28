@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-20
 - **Funding Amount**: $10,000 to $53,400
 - **Focus Area**: General
+- **Countries**: Albania
 
 ## Eligibility
 - Eligible Countries: Albania. Eligible applicants include not-for-profit U.S. and Albanian organisations (think tanks, civil society/NGOs) and U.S. and Albanian individuals; entrepreneur participants aged 18-40 with concrete startup ideas; for-profit entities ineligible

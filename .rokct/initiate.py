@@ -31,9 +31,9 @@ import zipfile
 # Every fetch below is pinned to this commit, so what this script downloads is
 # immutable; the executable targets are additionally SHA-256 verified against
 # EXPECTED_SHA256 before they are written anywhere.
-PROTOCOL_REF = "292b1a18bc3a47faa3ae4fdbfa24425fe634fa05"
+PROTOCOL_REF = "6b7c4e6abe4baef31526b5f4d5a53668e40f1d70"
 EXPECTED_SHA256 = {
-    "profiles/local/initiate.py": "fc0f026796ec936dcc40b6798bc1a4e3e90c466e034ba4c030bc7a8becb78ac1",
+    "profiles/local/initiate.py": "3be036991f61a15d4b8636202adae00ee05572fef008ea1e93163040dfdc8336",
     "workflows/maintenance.yml": "df37cf18061299ce6d413f3f9f5017882a7bd044e56e15bad24a13b03cff473d",
 }
 GITHUB_RAW_BASE = (
@@ -50,6 +50,23 @@ PROTOCOL_DIR = (
 )
 PROJECT_ROOT = os.getcwd()
 ROKCT_DIR = os.path.join(PROJECT_ROOT, ".rokct")
+
+# An SDK repo declares itself with an (empty is fine) marker at
+# .rokct/config/is_sdk. SDK repos never receive Protocol CI: initiate skips
+# those workflows and deletes any copy already in .github/workflows/.
+SDK_MARKER = os.path.join(ROKCT_DIR, "config", "is_sdk")
+SDK_EXCLUDED_WORKFLOWS = ("sync_workspace.yml", "maintenance.yml")
+
+
+def is_sdk_repo():
+    return os.path.isfile(SDK_MARKER)
+
+
+def remove_workflow(name):
+    path = os.path.join(PROJECT_ROOT, ".github", "workflows", name)
+    if os.path.isfile(path):
+        os.remove(path)
+        print(f"[init] SDK repo: removed .github/workflows/{name}")
 
 
 # The profile file this copy self-updates from. Stays in lockstep with the
@@ -167,9 +184,12 @@ def verify_pinned(rel_posix, data):
 
 
 # Bounded retry for transient network failures (connection resets, timeouts,
-# 429/5xx): 4 attempts with 2s/4s/8s backoff. Definitive HTTP errors such as
-# 404 or 401/403 still fail fast - retrying cannot fix those.
-FETCH_ATTEMPTS = 4
+# 429/5xx): 7 attempts, 2s/4s/8s/16s/30s/30s apart, a minute and a half in all.
+# GitHub's file server can be busy for a minute ("503 Backend.max_conn reached"
+# stopped the Sticks 1.2.53 build twice on 2026-12-26). Definitive HTTP errors
+# such as 404 or 401/403 still fail fast - retrying cannot fix those.
+FETCH_ATTEMPTS = 7
+FETCH_MAX_DELAY_SECONDS = 30
 TRANSIENT_HTTP_CODES = (429, 500, 502, 503, 504)
 
 
@@ -202,7 +222,7 @@ def fetch_url(url):
                 e.fetch_attempts = attempt
                 raise
             err = e
-        delay = 2**attempt
+        delay = min(2**attempt, FETCH_MAX_DELAY_SECONDS)
         print(
             f"[init] Transient error fetching {url} (attempt {attempt}/{FETCH_ATTEMPTS}): {err} - retrying in {delay}s",
             file=sys.stderr,
@@ -433,6 +453,9 @@ def main():
     # Skipped in CI: GITHUB_TOKEN lacks the `workflows` permission, so any
     # file deployed into .github/workflows/ gets the compose commit-back
     # remote-rejected by GitHub.
+    sdk = is_sdk_repo()
+    if sdk:
+        print("[init] SDK repo (.rokct/config/is_sdk present): Protocol CI disabled")
     if "RokctAI/" in origin_url and not os.environ.get("CI"):
         rok_workflows_src = os.path.join(PROTOCOL_DIR, "workflows", ".rok")
         # Staged under the git-ignored .rokct/tmp/ rather than
@@ -454,6 +477,9 @@ def main():
                 os.makedirs(dst_workflows, exist_ok=True)
                 repo_name = origin_url.split("RokctAI/")[-1].replace(".git", "")
                 for src_name, dst_name in select_rok_workflows(src_dir, repo_name):
+                    if sdk:
+                        remove_workflow(dst_name)
+                        continue
                     shutil.copy2(
                         os.path.join(src_dir, src_name),
                         os.path.join(dst_workflows, dst_name),
@@ -550,7 +576,10 @@ def main():
     ensure_file(
         "workflows/sync_workspace.py", os.path.join(ROKCT_DIR, "sync_workspace.py")
     )
-    if not os.environ.get("CI"):
+    if sdk:
+        for name in SDK_EXCLUDED_WORKFLOWS:
+            remove_workflow(name)
+    elif not os.environ.get("CI"):
         ensure_file(
             "workflows/sync_workspace.yml",
             os.path.join(PROJECT_ROOT, ".github", "workflows", "sync_workspace.yml"),
@@ -597,7 +626,7 @@ def main():
         else:
             print("[init] Standalone mode (no workspace sync)")
             # Only standalone or parent repos get the maintenance workflow (children don't need it)
-            if not os.environ.get("CI"):
+            if not os.environ.get("CI") and not sdk:
                 ensure_file(
                     "workflows/maintenance.yml",
                     os.path.join(
@@ -611,7 +640,11 @@ def main():
         # If config already exists, check if it's a parent (no parent_repo set)
         with open(cfg, "r", encoding="utf-8") as f:
             config_data = json.load(f)
-            if not config_data.get("parent_repo") and not os.environ.get("CI"):
+            if (
+                not config_data.get("parent_repo")
+                and not os.environ.get("CI")
+                and not sdk
+            ):
                 ensure_file(
                     "workflows/maintenance.yml",
                     os.path.join(

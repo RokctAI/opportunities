@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-14
 - **Funding Amount**: $1,000 to $6,000 per grant
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (New South Wales only). Open to Aboriginal Community-controlled, not-for-profit organisations including Aboriginal Corporations, incorporated associations, Local Aboriginal Land Councils, and unincorporated groups with eligible sponsorship

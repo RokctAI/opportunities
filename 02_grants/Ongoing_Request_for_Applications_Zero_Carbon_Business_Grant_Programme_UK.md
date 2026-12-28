@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: £1,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: United Kingdom. open to support pubs and hospitality businesses to reduce their energy costs, take action to help reduce their carbon footprint and commit to cutting carbon emissions and protecting the planet

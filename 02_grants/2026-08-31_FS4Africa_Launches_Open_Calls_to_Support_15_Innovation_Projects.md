@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-31
 - **Funding Amount**: €200,000 total budget; up to €40,000 per selected project (at least five projects funded)
 - **Focus Area**: General
+- **Countries**: African and European countries
 
 ## Eligibility
 - Eligible Countries: African and European countries (food systems focus). Open to innovation hubs applying as single entities (no consortia); must deliver a structured 8-month programme with at least six training-mentoring activities supporting Open Call 1 beneficiaries.

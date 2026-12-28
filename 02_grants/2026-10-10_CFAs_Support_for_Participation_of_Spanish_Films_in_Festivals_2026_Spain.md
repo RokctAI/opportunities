@@ -5,6 +5,7 @@
 - **Deadline**: 2026-10-10
 - **Funding Amount**: up to €25,000
 - **Focus Area**: General
+- **Countries**: Spain
 
 ## Eligibility
 - Eligible Countries: Spain. 

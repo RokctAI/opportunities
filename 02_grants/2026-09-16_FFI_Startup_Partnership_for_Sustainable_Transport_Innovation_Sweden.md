@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-16
 - **Funding Amount**: up to SEK 500,000
 - **Focus Area**: General
+- **Countries**: Sweden
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In Sweden. Eligible applicants include collaborative projects between knowledge-intensive startups, whether Swedish or international, and established need owners, where only the startup can act as the beneficiary of the funding

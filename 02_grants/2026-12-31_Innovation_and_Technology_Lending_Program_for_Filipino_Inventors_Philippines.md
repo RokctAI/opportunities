@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: Philippines
 
 ## Eligibility
 - Eligible Countries: Philippines. Eligible applicants include registered corporations or partnerships that hold active intellectual property rights such as letters patent, utility model registrations, or industrial design registrations

@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: Up to £5,000 per project
 - **Focus Area**: Fisheries / Biosecurity & Invasive Species Control
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Open to registered companies, startups, SMEs, and private sector ventures.

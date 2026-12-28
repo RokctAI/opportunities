@@ -5,6 +5,7 @@
 - **Deadline**: 2026-08-23
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. open to organisations with an interest in advancing cleantech innovation in the carbon management sector in the UK

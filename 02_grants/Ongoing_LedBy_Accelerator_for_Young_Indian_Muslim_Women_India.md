@@ -5,6 +5,7 @@
 - **Deadline**: Ongoing
 - **Funding Amount**: Unspecified
 - **Focus Area**: General
+- **Countries**: India
 
 ## Eligibility
 - Eligible Countries: India. Eligibility requires that applicants identify as Indian Muslim women, be at least 18 years of age at the time of application, reside in India for the duration of the program, commit to 100% attendance for all 12 sessions over 6 months and hold, or be in the final year of, a degree or diploma

@@ -5,6 +5,7 @@
 - **Deadline**: 2027-12-31
 - **Funding Amount**: budget of EUR 3,000,000
 - **Focus Area**: General
+- **Countries**: Austria
 
 ## Eligibility
 - Eligible Countries: Austria. 

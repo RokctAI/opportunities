@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-18
 - **Funding Amount**: $50,000
 - **Focus Area**: General
+- **Countries**: Bosnia And Herzegovina, Jordan, Lebanon, Macedonia, Montenegro, Morocco, Palestinian Territories, Tunisia
 
 ## Eligibility
 - Eligible Countries: Bosnia And Herzegovina, Jordan, Lebanon, Macedonia, Montenegro, Morocco, Latest Grants And Resources In Palestinian Territories, Tunisia. Eligible applicants include non-governmental organizations, community groups, universities, and small private enterprises

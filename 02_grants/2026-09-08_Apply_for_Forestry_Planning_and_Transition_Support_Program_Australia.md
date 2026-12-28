@@ -5,6 +5,7 @@
 - **Deadline**: 2026-09-08
 - **Funding Amount**: Up to AUD $275,000 per applicant
 - **Focus Area**: General
+- **Countries**: Australia
 
 ## Eligibility
 - Eligible Countries: Australia (New South Wales). Businesses impacted by harvesting restrictions in the Great Koala National Park moratorium; previously approved under the Forestry Industry Supply Chain Grant Program, or demonstrating significant revenue reduction or increased operating costs due to the moratorium; active ABN and ATO registration required

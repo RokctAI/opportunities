@@ -5,6 +5,7 @@
 - **Deadline**: 2026-12-31
 - **Funding Amount**: up to £6,000
 - **Focus Area**: General
+- **Countries**: United Kingdom
 
 ## Eligibility
 - Eligible Countries: Latest Grants And Resources In United Kingdom. Eligible applicants include unincorporated associations such as clubs and syndicates, commercial fisheries, local authorities, limited companies, Community Interest Companies (CICs), charities, angling clubs, commercial angling venues, syndicate fisheries, and local authorities that provide angling facilities

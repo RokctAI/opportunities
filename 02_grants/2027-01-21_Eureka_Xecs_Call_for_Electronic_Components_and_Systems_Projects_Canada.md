@@ -5,6 +5,7 @@
 - **Deadline**: 2027-01-21
 - **Funding Amount**: CAD 500,000
 - **Focus Area**: General
+- **Countries**: Canada
 
 ## Eligibility
 - Eligible Countries: Canada. eligibility requirements
